@@ -100,7 +100,7 @@
         "xo": "b7e3ed25496035880b82e0c4acd3685d37c5de63"
       },
       "prs": {},
-      "sha": "3f85e05825c39a771b1a7e31735e8cf0d97dcef3"
+      "sha": "c46401a35be91ac12f3de1201197e1ec330be97e"
     },
     "mish@main": {
       "files": {
@@ -120,7 +120,7 @@
     },
     "xo-nixpkg@main": {
       "files": {
-        "xo-fuse": "e2b7e14a2291ea1b6ee12db3e791c3f44087b5e49de4bdd83b318c1770f46088",
+        "xo-fuse": "8444c1e826ba68a5455bfe1f47ec1edd95ed5fdb610861a7a35465fb91de402a",
         "xo-isolation": "8f63f0c0c41fc9e14ab06b072c14a8b75c99fdaff9774472d5ad28a143b2ab2a",
         "xo-libvhdi": "0567a2747c53217a508fa4bb269fdfac3a70340c33364df38fd37cb5a74ededd",
         "xo-node": "9ad387dcb0a9e4017c0c0f9ec25655288e1a653b38fe6602387a37906cc660bb",
@@ -137,7 +137,7 @@
         "stable": "77b00ff8710d7d8d50272398575020de786813cb"
       },
       "prs": {},
-      "sha": "ebf04e261e1202ac0e7573a1b39e9eb994756de0"
+      "sha": "e87b0cf06f509876cd8b433f3bee2acdb5dc2af5"
     },
     "xva-ngelical@main": {
       "files": {
@@ -1100,7 +1100,7 @@
     },
     "maestro-cxa": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": true,
       "evidence": [
         {
@@ -1114,7 +1114,7 @@
       "policy": "bbd3620a873118a79d979fcba6bd2e9451ea15c5279d82be8b6486d77543462b",
       "pr": null,
       "repo": "maestro",
-      "status": "UPDATE_AVAILABLE"
+      "status": "OPEN"
     },
     "maestro-inventory": {
       "branch": "main",
@@ -1238,7 +1238,7 @@
     },
     "xo-fuse": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": true,
       "evidence": [
         {
@@ -1257,12 +1257,12 @@
           "value": "open"
         }
       ],
-      "fingerprint": "c97114256a4bc37f1b062516d553a871acf7a55bc74f9ff62287cf5fb9644bbe",
+      "fingerprint": "f4e9f4c9c4448d9e86e30eb1adba295161c014484fc44335f35316ff98b0e2a3",
       "id": "xo-fuse",
       "policy": "83647db49470e63e37d17c7f2215a3aba30ff488c58e0f459982f1bb62b95449",
       "pr": null,
       "repo": "xo-nixpkg",
-      "status": "OPEN"
+      "status": "UPDATE_AVAILABLE"
     },
     "xo-isolation": {
       "branch": "main",
@@ -1353,7 +1353,7 @@
     },
     "xo-permissions": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": true,
       "evidence": [
         {
@@ -1367,7 +1367,7 @@
       "policy": "0e6fbd63cb435f6052b0a2abfbabcc1e6b04d8636a859a7bb87c61fbe59769f3",
       "pr": null,
       "repo": "xo-nixpkg",
-      "status": "UPDATE_AVAILABLE"
+      "status": "OPEN"
     },
     "xo-restore": {
       "branch": "main",
@@ -1445,5 +1445,5 @@
   ],
   "schema": 1,
   "source": "b5c4a71f86787723be40f9a8a5a8107b3dd4b9ce",
-  "time": "2026-12-25T20:44:16+00:00"
+  "time": "2026-12-25T22:08:16+00:00"
 }
