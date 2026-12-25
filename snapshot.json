@@ -100,7 +100,7 @@
         "xo": "b7e3ed25496035880b82e0c4acd3685d37c5de63"
       },
       "prs": {},
-      "sha": "c46401a35be91ac12f3de1201197e1ec330be97e"
+      "sha": "7f819e367d1a777bd8b98b58fb99c4154464e331"
     },
     "mish@main": {
       "files": {
@@ -1182,7 +1182,7 @@
     },
     "mish-clients": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1211,7 +1211,7 @@
       "policy": "261fd22da39bbdf6689b5bd49f41c67ab6f1da2f7962b399f1b7c8a2a564600c",
       "pr": null,
       "repo": "mish",
-      "status": "UPDATE_AVAILABLE"
+      "status": "OPEN"
     },
     "once-nix": {
       "branch": "main",
@@ -1238,7 +1238,7 @@
     },
     "xo-fuse": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": true,
       "evidence": [
         {
@@ -1262,7 +1262,7 @@
       "policy": "83647db49470e63e37d17c7f2215a3aba30ff488c58e0f459982f1bb62b95449",
       "pr": null,
       "repo": "xo-nixpkg",
-      "status": "UPDATE_AVAILABLE"
+      "status": "OPEN"
     },
     "xo-isolation": {
       "branch": "main",
@@ -1445,5 +1445,5 @@
   ],
   "schema": 1,
   "source": "25f4b5ee14cda0bf60eff08f7a1186079c29bd5d",
-  "time": "2026-12-25T22:47:33+00:00"
+  "time": "2026-12-25T22:54:04+00:00"
 }
