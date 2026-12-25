@@ -1,5 +1,17 @@
 {
   "consumers": {
+    ".github@main": {
+      "files": {},
+      "pins": {},
+      "prs": {},
+      "sha": "25f4b5ee14cda0bf60eff08f7a1186079c29bd5d"
+    },
+    "determinate-wsl@main": {
+      "files": {},
+      "pins": {},
+      "prs": {},
+      "sha": "10c2f811d06bd4861b6f98e6b5c39351524a2021"
+    },
     "finite@main": {
       "files": {
         "finite-apparmor": "c079dcfbd4c02dec586280808dbe67d7397fd14017836fb9181471b555caf3ac",
@@ -31,7 +43,7 @@
         "legacy": "3.25.0"
       },
       "prs": {},
-      "sha": "873b776248dfb92e50ce82d96338ec210e2edf65"
+      "sha": "f5d758bd830412ae7eebe58137fc87f6d5ab7509"
     },
     "foundation@main": {
       "files": {
@@ -100,7 +112,7 @@
         "xo": "b7e3ed25496035880b82e0c4acd3685d37c5de63"
       },
       "prs": {},
-      "sha": "7f819e367d1a777bd8b98b58fb99c4154464e331"
+      "sha": "e9f85a5bc60e32478339c24a406d6f6cf949eb32"
     },
     "mish@main": {
       "files": {
@@ -109,6 +121,12 @@
       "pins": {},
       "prs": {},
       "sha": "a0c267bcadb30a0a0ee647fc5fcc0ed6215a0167"
+    },
+    "once-policy@main": {
+      "files": {},
+      "pins": {},
+      "prs": {},
+      "sha": "5a4234004dc9948a1d45d462f947b10411d91a33"
     },
     "once@main": {
       "files": {
@@ -148,8 +166,10 @@
       "sha": "bd5a1b78cef983432870ef292b8efec8a05409dd"
     }
   },
-  "discovered": "2026-12-25T20:26:39+00:00",
-  "discovery": [],
+  "discovered": "2026-12-25T23:27:26+00:00",
+  "discovery": [
+    "xo-nixpkg/default.nix"
+  ],
   "failures": [],
   "records": {
     "finite-apparmor": {
@@ -1445,5 +1465,5 @@
   ],
   "schema": 1,
   "source": "25f4b5ee14cda0bf60eff08f7a1186079c29bd5d",
-  "time": "2026-12-25T22:54:04+00:00"
+  "time": "2026-12-25T23:27:26+00:00"
 }
