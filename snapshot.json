@@ -120,7 +120,7 @@
     },
     "xo-nixpkg@main": {
       "files": {
-        "xo-fuse": "8444c1e826ba68a5455bfe1f47ec1edd95ed5fdb610861a7a35465fb91de402a",
+        "xo-fuse": "0cd4abb7514b1917ba44d3d4c1669b364aa21373116154145482bf4e2a6b20bb",
         "xo-isolation": "8f63f0c0c41fc9e14ab06b072c14a8b75c99fdaff9774472d5ad28a143b2ab2a",
         "xo-libvhdi": "0567a2747c53217a508fa4bb269fdfac3a70340c33364df38fd37cb5a74ededd",
         "xo-node": "9ad387dcb0a9e4017c0c0f9ec25655288e1a653b38fe6602387a37906cc660bb",
@@ -137,7 +137,7 @@
         "stable": "77b00ff8710d7d8d50272398575020de786813cb"
       },
       "prs": {},
-      "sha": "e87b0cf06f509876cd8b433f3bee2acdb5dc2af5"
+      "sha": "4ed92334ff4fcc94b491ff4b75cbb36c74a8e0c3"
     },
     "xva-ngelical@main": {
       "files": {
@@ -1182,7 +1182,7 @@
     },
     "mish-clients": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": false,
       "evidence": [
         {
@@ -1198,7 +1198,7 @@
         {
           "ref": "head:permissionlesstech/bitchat-android",
           "status": "HEAD",
-          "value": "8f205048efd667dc6d7e5d1ac44aae26c503fe7b"
+          "value": "99b1b173d4aded026ef4a2f1adc4e58879741ebf"
         },
         {
           "ref": "head:stevemoraco/bitchat-in-browser",
@@ -1206,12 +1206,12 @@
           "value": "b612d4a513ab9a585aa51a39a01076b06d2338c1"
         }
       ],
-      "fingerprint": "081025d635bdd2f1b998f8312479432738c70bd2d359c3a99794b42091bd11ab",
+      "fingerprint": "c1afb38fe6d7227f881484551cd21430cbce29caca093046b1aa8574c5a15cda",
       "id": "mish-clients",
       "policy": "261fd22da39bbdf6689b5bd49f41c67ab6f1da2f7962b399f1b7c8a2a564600c",
       "pr": null,
       "repo": "mish",
-      "status": "OPEN"
+      "status": "UPDATE_AVAILABLE"
     },
     "once-nix": {
       "branch": "main",
@@ -1257,7 +1257,7 @@
           "value": "open"
         }
       ],
-      "fingerprint": "f4e9f4c9c4448d9e86e30eb1adba295161c014484fc44335f35316ff98b0e2a3",
+      "fingerprint": "85cf7216686b86ec8a7660653f88d4bc802053f81e274592e43752ac0bd897e1",
       "id": "xo-fuse",
       "policy": "83647db49470e63e37d17c7f2215a3aba30ff488c58e0f459982f1bb62b95449",
       "pr": null,
@@ -1444,6 +1444,6 @@
     "xva-ngelical"
   ],
   "schema": 1,
-  "source": "b5c4a71f86787723be40f9a8a5a8107b3dd4b9ce",
-  "time": "2026-12-25T22:08:16+00:00"
+  "source": "25f4b5ee14cda0bf60eff08f7a1186079c29bd5d",
+  "time": "2026-12-25T22:47:33+00:00"
 }
