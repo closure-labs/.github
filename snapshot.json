@@ -1,17 +1,5 @@
 {
   "consumers": {
-    ".github@main": {
-      "files": {},
-      "pins": {},
-      "prs": {},
-      "sha": "b5c4a71f86787723be40f9a8a5a8107b3dd4b9ce"
-    },
-    "determinate-wsl@main": {
-      "files": {},
-      "pins": {},
-      "prs": {},
-      "sha": "10c2f811d06bd4861b6f98e6b5c39351524a2021"
-    },
     "finite@main": {
       "files": {
         "finite-apparmor": "c079dcfbd4c02dec586280808dbe67d7397fd14017836fb9181471b555caf3ac",
@@ -43,7 +31,7 @@
         "legacy": "3.25.0"
       },
       "prs": {},
-      "sha": "a3511bcb417662eafd9e8d6bb94d92e287d78410"
+      "sha": "873b776248dfb92e50ce82d96338ec210e2edf65"
     },
     "foundation@main": {
       "files": {
@@ -63,7 +51,7 @@
         "nixpkgs-weekly": "a349d4b3ce421fa2a68b233bf13609665ebf0884"
       },
       "prs": {},
-      "sha": "181c4106b950fa0125e65eba9f5ca18138740499"
+      "sha": "447df3aa1d31b78e06023adb2125dca42c36ca29"
     },
     "foundation@release-0.6": {
       "files": {
@@ -101,7 +89,7 @@
       "files": {
         "maestro-boost": "4851dca32ee85514d15c549d48dca4eec0054f714380297cd6e4e42f4abf81b8",
         "maestro-build": "4851dca32ee85514d15c549d48dca4eec0054f714380297cd6e4e42f4abf81b8",
-        "maestro-cxa": "c8f144e46a813b468005d57a4288c768e80ec70f5d1f34ec790f12b16193ca22",
+        "maestro-cxa": "95a40d6b39e45f9a260ac52f347f104a883e8bba71d4fbcafcefa3c0ead3de1a",
         "maestro-inventory": "6846b8e71e55369c5215aa95bb73a65a1725e1f41bd7426fb8815b606b6e9d8c",
         "maestro-runtime": "4851dca32ee85514d15c549d48dca4eec0054f714380297cd6e4e42f4abf81b8",
         "maestro-xo": "8ffa5e8d70f38ffa856123042cd7decf4d395e7d876cbd4898ebd22cc3752526"
@@ -112,7 +100,7 @@
         "xo": "b7e3ed25496035880b82e0c4acd3685d37c5de63"
       },
       "prs": {},
-      "sha": "cdfa2518f4416f4abbc049d5c74aaf1c0ea2adc0"
+      "sha": "3f85e05825c39a771b1a7e31735e8cf0d97dcef3"
     },
     "mish@main": {
       "files": {
@@ -121,12 +109,6 @@
       "pins": {},
       "prs": {},
       "sha": "a0c267bcadb30a0a0ee647fc5fcc0ed6215a0167"
-    },
-    "once-policy@main": {
-      "files": {},
-      "pins": {},
-      "prs": {},
-      "sha": "5a4234004dc9948a1d45d462f947b10411d91a33"
     },
     "once@main": {
       "files": {
@@ -143,7 +125,7 @@
         "xo-libvhdi": "0567a2747c53217a508fa4bb269fdfac3a70340c33364df38fd37cb5a74ededd",
         "xo-node": "9ad387dcb0a9e4017c0c0f9ec25655288e1a653b38fe6602387a37906cc660bb",
         "xo-packaging": "76fa8b348582555872a81f5c059057856087e03e96d67eb4ffcd9da897f8188b",
-        "xo-permissions": "784c3ac5a7f19089fad072fb962f81512aa9a4d32cc45913713ed4a4b30aa75c",
+        "xo-permissions": "56f5a9fdabb0f5b1b9b9053267fcd7a57b0f59bb52ac8e18fbde4c9ea05a0a06",
         "xo-restore": "8f63f0c0c41fc9e14ab06b072c14a8b75c99fdaff9774472d5ad28a143b2ab2a",
         "xo-retention": "8f63f0c0c41fc9e14ab06b072c14a8b75c99fdaff9774472d5ad28a143b2ab2a"
       },
@@ -155,7 +137,7 @@
         "stable": "77b00ff8710d7d8d50272398575020de786813cb"
       },
       "prs": {},
-      "sha": "49b4a1b3e313263a0e34175c2a4d490d5a6b1de1"
+      "sha": "ebf04e261e1202ac0e7573a1b39e9eb994756de0"
     },
     "xva-ngelical@main": {
       "files": {
@@ -172,7 +154,7 @@
   "records": {
     "finite-apparmor": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -195,7 +177,7 @@
     },
     "finite-camera": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -218,7 +200,7 @@
     },
     "finite-cvs": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -241,7 +223,7 @@
     },
     "finite-home": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -259,7 +241,7 @@
     },
     "finite-importer": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -282,7 +264,7 @@
     },
     "finite-kvm": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -315,7 +297,7 @@
     },
     "finite-locks": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -348,7 +330,7 @@
     },
     "finite-nix-community": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -381,7 +363,7 @@
     },
     "finite-nix-determinate": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": true,
       "evidence": [
         {
@@ -414,7 +396,7 @@
     },
     "finite-nix-legacy": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -457,7 +439,7 @@
     },
     "finite-recovery": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -475,7 +457,7 @@
     },
     "finite-retry": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -508,7 +490,7 @@
     },
     "finite-sensor": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -526,7 +508,7 @@
     },
     "finite-shim": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -544,7 +526,7 @@
     },
     "finite-tbb": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -572,7 +554,7 @@
     },
     "finite-tpm": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -600,7 +582,7 @@
     },
     "finite-uki": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -633,7 +615,7 @@
     },
     "finite-userns": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -666,7 +648,7 @@
     },
     "foundation-activation": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -689,7 +671,7 @@
     },
     "foundation-activation@release-0.6": {
       "branch": "release-0.6",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -712,7 +694,7 @@
     },
     "foundation-chatgpt": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -730,7 +712,7 @@
     },
     "foundation-chatgpt@release-0.6": {
       "branch": "release-0.6",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -748,7 +730,7 @@
     },
     "foundation-chromium": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -771,7 +753,7 @@
     },
     "foundation-chromium@release-0.6": {
       "branch": "release-0.6",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -794,7 +776,7 @@
     },
     "foundation-ffmpeg": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": true,
       "evidence": [
         {
@@ -822,7 +804,7 @@
     },
     "foundation-ffmpeg@release-0.6": {
       "branch": "release-0.6",
-      "changed": true,
+      "changed": false,
       "eligible": true,
       "evidence": [
         {
@@ -850,7 +832,7 @@
     },
     "foundation-retry": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -888,7 +870,7 @@
     },
     "foundation-retry@release-0.6": {
       "branch": "release-0.6",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -926,7 +908,7 @@
     },
     "foundation-xinux": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -944,7 +926,7 @@
     },
     "foundation-xinux@release-0.6": {
       "branch": "release-0.6",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -962,7 +944,7 @@
     },
     "foundation-yq": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": true,
       "evidence": [
         {
@@ -980,7 +962,7 @@
     },
     "foundation-yq@release-0.6": {
       "branch": "release-0.6",
-      "changed": true,
+      "changed": false,
       "eligible": true,
       "evidence": [
         {
@@ -998,7 +980,7 @@
     },
     "libvhdi-bitmap": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1016,7 +998,7 @@
     },
     "libvhdi-nixpkgs": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1039,7 +1021,7 @@
     },
     "libvhdi-release": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1067,7 +1049,7 @@
     },
     "maestro-boost": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1100,7 +1082,7 @@
     },
     "maestro-build": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": true,
       "evidence": [
         {
@@ -1127,16 +1109,16 @@
           "value": "v3.26.0"
         }
       ],
-      "fingerprint": "34f8d6d33a5fde9af572959e8d6d4b233ef3c3da7d39ab4d1a2f6c2e0aaa796a",
+      "fingerprint": "41c4b05c3a16640605d5e8232ffeaa731cfac6509d2c3e7bde325232cdc1e4b8",
       "id": "maestro-cxa",
       "policy": "bbd3620a873118a79d979fcba6bd2e9451ea15c5279d82be8b6486d77543462b",
       "pr": null,
       "repo": "maestro",
-      "status": "OPEN"
+      "status": "UPDATE_AVAILABLE"
     },
     "maestro-inventory": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1159,7 +1141,7 @@
     },
     "maestro-runtime": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1177,7 +1159,7 @@
     },
     "maestro-xo": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1200,7 +1182,7 @@
     },
     "mish-clients": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1233,7 +1215,7 @@
     },
     "once-nix": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1256,7 +1238,7 @@
     },
     "xo-fuse": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": true,
       "evidence": [
         {
@@ -1284,7 +1266,7 @@
     },
     "xo-isolation": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1302,7 +1284,7 @@
     },
     "xo-libvhdi": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": true,
       "evidence": [
         {
@@ -1325,7 +1307,7 @@
     },
     "xo-node": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1353,7 +1335,7 @@
     },
     "xo-packaging": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1380,16 +1362,16 @@
           "value": "abebeb4ff191b6507e7b52f5d1c74bdf6e200894"
         }
       ],
-      "fingerprint": "330ce4bb8cafff47423b6fe1ee7bfd76c4babb661f77816e6de93d3f0f49c1c8",
+      "fingerprint": "95be876932e668f1c0c2f2a4a7923c734d061a76743971630dd76118aeb76095",
       "id": "xo-permissions",
       "policy": "0e6fbd63cb435f6052b0a2abfbabcc1e6b04d8636a859a7bb87c61fbe59769f3",
       "pr": null,
       "repo": "xo-nixpkg",
-      "status": "OPEN"
+      "status": "UPDATE_AVAILABLE"
     },
     "xo-restore": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1407,7 +1389,7 @@
     },
     "xo-retention": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1425,7 +1407,7 @@
     },
     "xva-ahci": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1463,5 +1445,5 @@
   ],
   "schema": 1,
   "source": "b5c4a71f86787723be40f9a8a5a8107b3dd4b9ce",
-  "time": "2026-12-25T20:26:39+00:00"
+  "time": "2026-12-25T20:44:16+00:00"
 }
