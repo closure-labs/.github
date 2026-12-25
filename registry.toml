@@ -1,0 +1,515 @@
+schema = 1
+branches = {foundation = ["main", "release-0.6"]}
+
+[[watch]]
+id = "finite-nix-community"
+repo = "finite"
+priority = "high"
+title = "Community Nix 416"
+location = "lib/community-nix-backport.nix"
+introduced = "ba9c60f6c7efd46be28994d6b71d5affefe5f494"
+all = ["tag:NixOS/nix"]
+related = ["pr:NixOS/nix#16722", "pr:NixOS/nix#17084", "issue:NixOS/nix#16939"]
+verify = "Run transfer, duplicate headers, signed NAR, corrupt import, retry and sandbox tests."
+manual = "Require installed guest, migration, signature and rollback evidence before merging. Keep unrelated runtime patches."
+edit = ["sources/dakota-community-nix.json", "lib/community-nix-backport.nix", "tests/dakota/community-payload.sh"]
+
+[[watch]]
+id = "finite-nix-determinate"
+repo = "finite"
+priority = "high"
+title = "Determinate GNOME 416"
+location = "lib/native-nix-backport.nix"
+introduced = "8ea33bcb30b899ad5541d154f121bd765179474d"
+all = ["tag:DeterminateSystems/nix-src"]
+related = ["pr:NixOS/nix#16722", "pr:NixOS/nix#17084", "issue:DeterminateSystems/nix-src#750"]
+verify = "Run transfer, duplicate headers, signed NAR, corrupt import, retry and sandbox tests."
+manual = "Require installed guest, migration, signature and rollback evidence before merging. Keep unrelated runtime patches."
+edit = ["sources/dakota-determinate-successor.json", "lib/native-nix-backport.nix", "scripts/dakota/runtime-payload.sh", "scripts/dakota/provisioning-payload.nix"]
+
+[[watch]]
+id = "finite-nix-legacy"
+repo = "finite"
+priority = "high"
+title = "Vintage installer and Nix 416"
+location = "sources/determinate-nix.json"
+introduced = "98f5ed39cf5921cab7fa9339bfed06b1a644fe0a"
+all = ["issue:DeterminateSystems/nix-src#750", "tag:DeterminateSystems/nix-src"]
+any = ["pr:NixOS/nix#16722", "pr:NixOS/nix#17084"]
+verify = "Run transfer, duplicate headers, signed NAR, corrupt import, retry and sandbox tests."
+manual = "Require installed guest, migration, signature and rollback evidence before merging. Keep unrelated runtime patches."
+edit = ["sources/determinate-nix.json"]
+
+[[watch]]
+id = "finite-locks"
+repo = "finite"
+priority = "medium"
+title = "Rejected import locks"
+location = "patches/nix/rejected-import-lock.patch"
+introduced = "0d255870df48f4c4efb1d869dc68ae9b39a42dd4"
+all = ["tag:NixOS/nix", "tag:DeterminateSystems/nix-src"]
+related = ["pr:NixOS/nix#16722", "pr:NixOS/nix#17084"]
+verify = "Check fresh versus retained locks and signed retry."
+manual = "Verify each active provider separately."
+
+[[watch]]
+id = "finite-tbb"
+repo = "finite"
+priority = "medium"
+title = "oneTBB huge-page probe"
+location = "lib/native-nix-backport.nix"
+introduced = "70fda32f4b13712e1cf581a5c38e6b7807e79326"
+all = ["tag:NixOS/nix", "tag:DeterminateSystems/nix-src"]
+related = ["version:uxlfoundation/oneTBB"]
+verify = "Verify BLAKE3 and trace startup without the huge-page probe."
+manual = "Verify each active provider separately."
+
+[[watch]]
+id = "finite-kvm"
+repo = "finite"
+priority = "medium"
+title = "KVM detection"
+location = "lib/community-nix-backport.nix"
+introduced = "2616201167d260322db89f3f778efdeb8fb7ba67"
+all = ["tag:NixOS/nix", "tag:DeterminateSystems/nix-src"]
+related = ["pr:NixOS/nix#16722", "pr:NixOS/nix#17084"]
+verify = "Verify UKI KVM isolation and stock detection."
+manual = "Verify each active provider separately."
+
+[[watch]]
+id = "finite-userns"
+repo = "finite"
+priority = "medium"
+title = "Builder user namespaces"
+location = "patches/nix/determinate-required-userns.patch"
+introduced = "1ea5c69ac61419b26c89a096c8957bbe021e6c46"
+all = ["tag:NixOS/nix", "tag:DeterminateSystems/nix-src"]
+related = ["pr:NixOS/nix#16722", "pr:NixOS/nix#17084"]
+verify = "Verify strict sandbox, real builder namespace and no fallback."
+manual = "Verify each active provider separately."
+
+[[watch]]
+id = "finite-retry"
+repo = "finite"
+priority = "medium"
+title = "CI interrupted downloads"
+location = "scripts/ci/nix-checks.py"
+introduced = "2aabfa962bafde51f1d43a0ef0ad57b7114319de"
+all = ["tag:NixOS/nix", "tag:DeterminateSystems/nix-src"]
+related = ["pr:NixOS/nix#16722", "pr:NixOS/nix#17084"]
+verify = "Check same-URL recovery and permanent failures."
+manual = "Verify each active provider separately."
+
+[[watch]]
+id = "finite-uki"
+repo = "finite"
+priority = "high"
+title = "Sealed UKI adoption"
+location = "docs/ci-and-releases.md"
+introduced = "da8a19ab142b479e3fb3a8ad7abf202341a9e20e"
+all = ["release:bootc-dev/bootc#2776", "issue:projectbluefin/dakota#2017"]
+related = ["issue:bootc-dev/bootc#2556", "tag:projectbluefin/dakota"]
+verify = "Check the stable ISO and mixed Type 1/UKI boot entries."
+manual = "Prove Secure Boot, PCR 11 unlock and rollback."
+
+[[watch]]
+id = "finite-camera"
+repo = "finite"
+priority = "high"
+title = "libcamera stop patch"
+location = "scripts/dakota/xps9350-webcam/ci-libcamera.nix"
+introduced = "ff7a06375481721b725f0f2cd92ca0765d14cad0"
+all = ["patchwork:29065"]
+related = ["version:libcamera-org/libcamera"]
+verify = "Check stock library, exact ABI and pending-request handling."
+manual = "Repeat capture, stop and restart on an XPS 9350."
+edit = ["scripts/dakota/xps9350-webcam/ci-libcamera.sh", "scripts/dakota/xps9350-webcam/ci-libcamera-check.sh", "scripts/dakota/xps9350-webcam/prepare-webcam", "scripts/dakota/xps9350-webcam/install.sh", "scripts/dakota/qualify-iso-phase.sh", "scripts/dakota/xps9350-webcam/README.md"]
+
+[[watch]]
+id = "finite-cvs"
+repo = "finite"
+priority = "medium"
+title = "Intel CVS bridge"
+location = "scripts/dakota/xps9350-webcam/README.md"
+introduced = "4d50edc09ae9eed1fb95379e852bbc4ddb082ea3"
+all = ["tag:projectbluefin/dakota", "commit:torvalds/linux@3b266ee2a63b5b71c44c7550261e172a3ff5703e"]
+verify = "Verify signed in-image driver and correct sensor binding."
+manual = "Qualify on IPU7 hardware."
+
+[[watch]]
+id = "finite-sensor"
+repo = "finite"
+priority = "medium"
+title = "OV02C10 camera helper"
+location = "docs/troubleshooting.md"
+introduced = "6e41c11e7eefbb72e4084182876d9491953ed745"
+all = ["version:libcamera-org/libcamera"]
+verify = "Verify the stock IPA handles the sensor."
+manual = "Check exposure and color."
+
+[[watch]]
+id = "finite-tpm"
+repo = "finite"
+priority = "high"
+title = "QEMU TPM stall"
+location = "scripts/dakota/tpm-qemu.py"
+introduced = "7d679d20a103c5b5e60376d8788a0b407fcfdcc9"
+all = ["gitlab:qemu-project/qemu#4581"]
+related = ["issue:giantswarm/vm-manager#102", "issue:giantswarm/vm-manager#84"]
+verify = "Repeat cold TPM boots without io_uring filter."
+manual = "Verify the exact hosted runner package on stock and UKI boots."
+edit = ["scripts/dakota/tpm-qemu.py", "tests/dakota/tpm-qemu.py", "tests/dakota/uki-providers.py", "docs/dakota-physical-pilot.md"]
+
+[[watch]]
+id = "finite-apparmor"
+repo = "finite"
+priority = "medium"
+title = "Vendor AppArmor"
+location = "files/dakota/apparmor/NOTICE"
+introduced = "ddff8d65096b97abf96e44c1ca5b0993ca560dea"
+all = ["issue:projectbluefin/dakota#2142", "pr:projectbluefin/dakota#2175"]
+verify = "Verify all 310 include files, activation, profile enforcement and rollback."
+
+[[watch]]
+id = "finite-recovery"
+repo = "finite"
+priority = "medium"
+title = "LUKS recovery tokens"
+location = "tests/dakota/iso-guest.sh"
+introduced = "9aa3e3d40de365815d68a258e7425d4cae1211a2"
+all = ["issue:projectbluefin/dakota#2141"]
+verify = "Test the recovery key and TPM unlock."
+
+[[watch]]
+id = "finite-shim"
+repo = "finite"
+priority = "medium"
+title = "Vendor shim enrollment"
+location = "scripts/dakota/dakota-mok-console.py"
+introduced = "cfcad2501d2011e461797d4ff4d344a7e493c865"
+all = ["issue:projectbluefin/dakota#2135"]
+verify = "Check MokManager and independent camera enrollment."
+
+[[watch]]
+id = "finite-home"
+repo = "finite"
+priority = "medium"
+title = "Second-disk home"
+location = "scripts/dakota/installer-branding.py"
+introduced = "e6c0eb77db92a3852ed816e52b1fac3a6d4f9c6a"
+all = ["pr:projectbluefin/dakota#2225"]
+verify = "Test both disk layouts, home ordering and Nix persistence."
+
+[[watch]]
+id = "finite-importer"
+repo = "finite"
+priority = "medium"
+title = "Reproducible host importer"
+location = "lib/native-bootc.nix"
+introduced = "4e802ac1ad665fad687d6d26a91f6c96832e4b08"
+all = ["pr:z-galaxy/zlink#314", "tag:bootc-dev/bootc"]
+verify = "Verify ordered Varlink output, PCRE2 and importer hashes."
+
+[[watch]]
+id = "finite-old-boot"
+repo = "finite"
+priority = "medium"
+title = "Legacy installer"
+location = "files/installer/install_finite_fstab"
+introduced = "b816111bbe41156bbb9988b666993cfb1dccfd9f"
+all = ["issue:bootc-dev/bootc#971", "pr:bootc-dev/bootc#1113", "issue:bootc-dev/bootc#476", "issue:bootc-dev/bootc#477", "issue:bootc-dev/bootc#1329", "issue:bootc-dev/bootc#2539", "pr:bootc-dev/bootc#2573"]
+verify = "Only revisit fstab, XBOOTLDR and encryption if Native resumes."
+dormant = true
+
+[[watch]]
+id = "foundation-chromium"
+repo = "foundation"
+priority = "medium"
+title = "Native Wayland Chromium"
+location = "modules/apps/ungoogled-chromium/_home.nix"
+introduced = "a7bc13e09f186fc9035d36383ec1b93bc03be06e"
+all = ["pr:1Password/arboard#261"]
+related = ["issue:1Password/arboard#260"]
+verify = "Check launcher and disable the X11 default."
+manual = "Confirm 1Password ships the fix. Fully restart native Wayland Chromium, paste and check cursor size."
+edit = ["modules/apps/ungoogled-chromium/_home.nix", "docs/CONFIGURATION.md"]
+
+[[watch]]
+id = "foundation-activation"
+repo = "foundation"
+priority = "medium"
+title = "Home Manager profile command"
+location = "modules/home/activation/_home.nix"
+introduced = "65bc23b7f1db88cfd697ee3497ad343bfd02f81d"
+all = ["pr:nix-community/home-manager#10320"]
+related = ["issue:nix-community/home-manager#9598"]
+verify = "Verify pinned activation with modern, older and legacy CLIs."
+edit = ["modules/home/activation/_home.nix"]
+
+[[watch]]
+id = "foundation-yq"
+repo = "foundation"
+priority = "high"
+title = "yq x/net backport"
+location = "modules/providers/nixpkgs/_yq.nix"
+introduced = "1f99c54df9d903b714c9495dff009fdb17d58ff6"
+all = ["release:mikefarah/yq#3039"]
+verify = "Verify the locked binary includes the GO-2026-6612 fix and test the installer."
+edit = ["modules/providers/nixpkgs/_yq.nix", "modules/providers/nixpkgs/_yq-x-net.patch", "modules/ci/_checks.nix", "modules/ci/_graph.json"]
+
+[[watch]]
+id = "foundation-ffmpeg"
+repo = "foundation"
+priority = "high"
+title = "Desktop FFmpeg snapshot"
+location = ".tack/pins.toml"
+introduced = "dcdcfec82d2c8a695e7233524486ae231f4455f0"
+all = ["pr:NixOS/nixpkgs#598767", "pr:NixOS/nixpkgs#590840"]
+related = ["pr:NixOS/nixpkgs#599243"]
+verify = "Verify CVE-2026-135736 and CVE-2026-135743 in shared channels and desktop closure."
+edit = [".tack/pins.toml", ".tack/pins.lock.json", "flake.nix", "tests/check-tack-pins.py", "docs/API.md"]
+
+[[watch]]
+id = "foundation-retry"
+repo = "foundation"
+priority = "medium"
+title = "Host download retries"
+location = "scripts/home.py"
+introduced = "a8f11dbdff0748c2e218d0c1075c0b4eab7592f0"
+all = ["tag:NixOS/nix", "tag:DeterminateSystems/nix-src"]
+related = ["pr:NixOS/nix#16722", "pr:NixOS/nix#17084", "issue:DeterminateSystems/nix-src#750"]
+verify = "Verify interrupted and integrity failures across supported hosts."
+
+[[watch]]
+id = "foundation-chatgpt"
+repo = "foundation"
+priority = "medium"
+title = "ChatGPT Desktop fetcher"
+location = "modules/apps/chatgpt-desktop/_package.nix"
+introduced = "6895c3b9ff8d239fdc5dd59d313b3a64fbfa1c78"
+all = ["head:csoftware-arigpt/nixos-chatgpt"]
+verify = "Check versioned package URLs and startup."
+
+[[watch]]
+id = "foundation-xinux"
+repo = "foundation"
+priority = "medium"
+title = "Xinux integration"
+location = "modules/apps/xinux-software-center/_package.nix"
+introduced = "83f3add65106f9f2038fb5ef3f7ea59de7357ab0"
+all = ["head:xinux-org/software-center"]
+verify = "Compare each downstream adaptation and verify application integration."
+
+[[watch]]
+id = "maestro-boost"
+repo = "maestro"
+priority = "high"
+title = "Determinate Boost override"
+location = "modules/features/platform/nix.nix"
+introduced = "469c81bb4efca6d76280532e58ac487a29507e09"
+all = ["issue:DeterminateSystems/nix-src#875", "pr:NixOS/nixpkgs#601518"]
+related = ["issue:NixOS/nix#16180"]
+verify = "Test scoped IPv6 URLs and appliance dependency resolution."
+edit = ["modules/features/platform/nix.nix"]
+
+[[watch]]
+id = "maestro-cxa"
+repo = "maestro"
+priority = "medium"
+title = "Exception forwarding"
+location = "modules/features/platform/nix.nix"
+introduced = "b396ef473e09c534b7d794ef0663c0afcedadf89"
+all = ["tag:DeterminateSystems/nix-src"]
+verify = "Verify load order with transitive libnixutil consumers."
+edit = ["modules/features/platform/nix.nix", "modules/features/platform/_source/determinate-cxa-throw.patch", "modules/ci/checks/contracts.nix", "modules/ci/checks/_tests/flake-validation.py"]
+
+[[watch]]
+id = "maestro-build"
+repo = "maestro"
+priority = "medium"
+title = "Wasmtime and Meson overrides"
+location = "modules/features/platform/nix.nix"
+introduced = "e5c286d7035d18c1016f7a7ad85302cbd2ae558f"
+all = ["tag:DeterminateSystems/nix-src"]
+verify = "Check zstd, Wasmtime, Meson and installed runtime."
+edit = ["modules/features/platform/nix.nix"]
+
+[[watch]]
+id = "maestro-inventory"
+repo = "maestro"
+priority = "medium"
+title = "sbomnix 1.7.6 patches"
+location = "modules/ci/inventory/_lib/sbomnix.nix"
+introduced = "5b5f067ee37e0e6cca134524a370a580dd4f90a3"
+all = ["pr:tiiuae/sbomnix#294", "version:tiiuae/sbomnix"]
+verify = "Compare metadata, derivations and inventory coverage without nixmeta."
+
+[[watch]]
+id = "maestro-runtime"
+repo = "maestro"
+priority = "medium"
+title = "Official Determinate runtime"
+location = "modules/features/platform/nix.nix"
+introduced = "dfa6d4fe06344acb5aa2db4576cd841d868e8f7b"
+all = ["tag:DeterminateSystems/nix-src"]
+verify = "Require Boost, exception, build and appliance tests before removing custom rebuild."
+
+[[watch]]
+id = "maestro-xo"
+repo = "maestro"
+priority = "high"
+title = "XO and libvhdi adoption"
+location = ".tack/pins.lock.json"
+introduced = "95fd62b3d34a3c513205323e753fa25aea02c8e4"
+all = ["tag:closure-labs/xo-nixpkg"]
+related = ["pr:libyal/libvhdi#25"]
+verify = "Qualify next XO release including fixed-VHDX and appliance restore."
+
+[[watch]]
+id = "libvhdi-release"
+repo = "libvhdi-nixpkg"
+priority = "critical"
+title = "Fixed VHDX reads"
+location = "default.nix"
+introduced = "c5a034324bcc033c85fe88c9c532788dcd4892c0a745e709a35cdef5d4993bc9"
+all = ["tag:libyal/libvhdi"]
+related = ["issue:libyal/libvhdi#24", "release:libyal/libvhdi#25"]
+verify = "Run upstream suite, FUSE 3 linkage and 4/32 GiB fixed and dynamic reads."
+edit = ["default.nix"]
+
+[[watch]]
+id = "libvhdi-bitmap"
+repo = "libvhdi-nixpkg"
+priority = "medium"
+title = "Bitmap optimization"
+location = "default.nix"
+introduced = "6a86e95bbde7fb10b7c1c37936f73cdca77d03467b762ccd8a317cc596704e2e"
+all = ["release:libyal/libvhdi#26"]
+verify = "Compare data and throughput independently."
+
+[[watch]]
+id = "libvhdi-nixpkgs"
+repo = "libvhdi-nixpkg"
+priority = "medium"
+title = "Nixpkgs inclusion"
+location = "docs/development.md"
+introduced = "c5a034324bcc033c85fe88c9c532788dcd4892c0a745e709a35cdef5d4993bc9"
+all = ["search:NixOS/nixpkgs#libvhdi"]
+related = ["pr:NixOS/nixpkgs#598554"]
+verify = "Verify FUSE 3 and archive packaging on a successor PR."
+
+[[watch]]
+id = "xo-libvhdi"
+repo = "xo-nixpkg"
+priority = "critical"
+title = "Standalone VHDX adoption"
+location = "flake.nix"
+introduced = "0c6f2eaa91d5eca743e7c6efe3f27a2d7aa874a0"
+all = ["head:closure-labs/libvhdi-nixpkg"]
+related = ["pr:libyal/libvhdi#25"]
+verify = "Verify the archive and both sector boundaries."
+edit = ["flake.nix", "flake.lock"]
+
+[[watch]]
+id = "xo-fuse"
+repo = "xo-nixpkg"
+priority = "high"
+title = "Private FUSE 2 binding"
+location = "nix/fuse2-compat/default.nix"
+introduced = "f1af30995bdd514c48610ee9f9bec423256d5749"
+all = ["head:vatesfr/xen-orchestra"]
+related = ["pr:vatesfr/xen-orchestra#10609", "head:fuse-friends/fuse-native"]
+verify = "Verify maintained FUSE 3 API, mount/read/unmount and isolated restore."
+edit = ["default.nix", "flake.nix", "nix/tests/xo-server-service.nix", "tests/test_fuse_compat.py", "nix/fuse2-compat/COPYING", "nix/fuse2-compat/README.md", "nix/fuse2-compat/default.nix", "nix/fuse2-compat/fuse2-Do-not-set-FUSERMOUNT_DIR.patch", "nix/fuse2-compat/fuse2-gettext-0.25.patch", "docs/configuration.md", "docs/testing.md", "docs/nixpkgs-submission.md", "docs/ci-build-performance.md"]
+
+[[watch]]
+id = "xo-node"
+repo = "xo-nixpkg"
+priority = "medium"
+title = "Node LTS compatibility"
+location = "nix/sources/node-lts.json"
+introduced = "be9025ca5b870131df7fc847e7e0ea9aed4dfcdb"
+all = ["pr:vatesfr/xen-orchestra#10721"]
+related = ["pr:vatesfr/xen-orchestra#10790", "node:lts"]
+verify = "Preserve Node 24 hold through 2028-04-30. Test HTTP requests and matched full/slim packages."
+
+[[watch]]
+id = "xo-permissions"
+repo = "xo-nixpkg"
+priority = "medium"
+title = "Backup access flags"
+location = "nix/compile-workspaces.nix"
+introduced = "be9025ca5b870131df7fc847e7e0ea9aed4dfcdb"
+all = ["head:vatesfr/xen-orchestra"]
+verify = "Check enforced read/write permissions on all three channels."
+edit = ["nix/compile-workspaces.nix"]
+
+[[watch]]
+id = "xo-restore"
+repo = "xo-nixpkg"
+priority = "high"
+title = "Concurrent restore"
+location = "nix/patches/xo-isolated-file-restore.patch"
+introduced = "0ea49f1ddae4009c4504fb90b1b89ee3aacb157f"
+all = ["pr:vatesfr/xen-orchestra#11091"]
+verify = "Read backups during merge."
+
+[[watch]]
+id = "xo-retention"
+repo = "xo-nixpkg"
+priority = "high"
+title = "Backup retention"
+location = "nix/patches/xo-isolated-file-restore.patch"
+introduced = "0ea49f1ddae4009c4504fb90b1b89ee3aacb157f"
+all = ["pr:vatesfr/xen-orchestra#11137"]
+verify = "Simulate unreadable backup metadata."
+
+[[watch]]
+id = "xo-isolation"
+repo = "xo-nixpkg"
+priority = "high"
+title = "Guest restore routing"
+location = "nix/patches/xo-isolated-file-restore.patch"
+introduced = "0ea49f1ddae4009c4504fb90b1b89ee3aacb157f"
+all = ["head:vatesfr/xen-orchestra"]
+verify = "Prove equivalent isolation and no host mounts."
+
+[[watch]]
+id = "xo-packaging"
+repo = "xo-nixpkg"
+priority = "medium"
+title = "Workspace and Vectura patches"
+location = "nix/vectura.nix"
+introduced = "c16504fb2145ea1f15690c616430e42683164b22"
+all = ["head:vatesfr/xen-orchestra"]
+verify = "Check deterministic index, docs, immutable sources, generation config, OpenMetrics and TLS builds."
+
+[[watch]]
+id = "mish-clients"
+repo = "mish"
+priority = "medium"
+title = "Local Event clients"
+location = "clients/README.md"
+introduced = "50f61fb5c62677fb06e25f79a2ba15129b2b9f4e"
+all = ["head:permissionlesstech/bitchat", "head:permissionlesstech/bitchat-android", "head:BarefootJoey/witchat", "head:stevemoraco/bitchat-in-browser"]
+verify = "Verify Local Event feature parity and native client tests."
+
+[[watch]]
+id = "xva-ahci"
+repo = "xva-ngelical"
+priority = "medium"
+title = "AHCI and firmware"
+location = "DESIGN.md"
+introduced = "bd5a1b78cef983432870ef292b8efec8a05409dd"
+all = ["head:Zeal-Operating-System/ZealOS", "head:xapi-project/xen-api"]
+verify = "Check port initialization and native disk and ATAPI support."
+
+[[watch]]
+id = "once-nix"
+repo = "once"
+priority = "medium"
+title = "Portable traces"
+location = "scripts/github-common.sh"
+introduced = "5a70cdfb1841077ec6cea8660d6b390642228bbd"
+all = ["tag:NixOS/nix", "tag:DeterminateSystems/nix-src"]
+verify = "Verify portable traces on Nix and Determinate before advancing."

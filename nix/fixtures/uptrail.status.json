@@ -1,0 +1,7 @@
+{"version":1,"waits":[
+  {"location":"test","ref":"pkg","fixed":{"kind":"pkg","pkg":"yq-go","input":"nixpkgs","version":"4.55.1"}},
+  {"location":"test","ref":"tack","fixed":{"kind":"revision","input":"home-manager","revision":"abcd"}},
+  {"location":"test","ref":"flake","fixed":{"kind":"revision","input":"nixpkgs","revision":"4567"}},
+  {"location":"test","ref":"stale","fixed":{"kind":"revision","input":"nixpkgs","revision":"7654"}},
+  {"location":"test","ref":"unverified","fixed":{"kind":"always","detail":"merged"}}
+]}
