@@ -89,7 +89,7 @@
       "files": {
         "maestro-boost": "4851dca32ee85514d15c549d48dca4eec0054f714380297cd6e4e42f4abf81b8",
         "maestro-build": "4851dca32ee85514d15c549d48dca4eec0054f714380297cd6e4e42f4abf81b8",
-        "maestro-cxa": "ce3c4fae3bac6fcc6d2471eb7e05a9c6921302c4df70d04200e2289a71e27f3d",
+        "maestro-cxa": "251e4b0c78e2c967211cc2e68dc9833d183f76f72b5b595531319662c6499086",
         "maestro-inventory": "6846b8e71e55369c5215aa95bb73a65a1725e1f41bd7426fb8815b606b6e9d8c",
         "maestro-runtime": "4851dca32ee85514d15c549d48dca4eec0054f714380297cd6e4e42f4abf81b8",
         "maestro-xo": "8ffa5e8d70f38ffa856123042cd7decf4d395e7d876cbd4898ebd22cc3752526"
@@ -100,7 +100,7 @@
         "xo": "b7e3ed25496035880b82e0c4acd3685d37c5de63"
       },
       "prs": {},
-      "sha": "7aa20c24fb1da3da2250d5468413a77ec475d0bc"
+      "sha": "ac35a1745f781587ca56f698a20b9cc26321a2f9"
     },
     "mish@main": {
       "files": {
@@ -185,7 +185,7 @@
     },
     "finite-camera": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -208,7 +208,7 @@
     },
     "finite-cvs": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -227,7 +227,7 @@
       "policy": "2f3d0144fdcaa8214a2e8f4ddda1fa46a51aba1c542131fbcc8b6c5c2f65428f",
       "pr": null,
       "repo": "finite",
-      "status": "UPDATE_AVAILABLE"
+      "status": "OPEN"
     },
     "finite-home": {
       "branch": "main",
@@ -562,7 +562,7 @@
     },
     "finite-tpm": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -590,7 +590,7 @@
     },
     "finite-uki": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1108,7 +1108,7 @@
     },
     "maestro-cxa": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": true,
       "evidence": [
         {
@@ -1117,12 +1117,12 @@
           "value": "v3.26.0"
         }
       ],
-      "fingerprint": "9ea287108bd2558deeaaa7fc9f6d4c3b18a9e9ffb5f7fcaab06176379b299416",
+      "fingerprint": "85d446402bd43d0fe7b9a902fb4e8b9408fcab70a8a301f39ced7c5a66458cad",
       "id": "maestro-cxa",
       "policy": "bbd3620a873118a79d979fcba6bd2e9451ea15c5279d82be8b6486d77543462b",
       "pr": null,
       "repo": "maestro",
-      "status": "OPEN"
+      "status": "UPDATE_AVAILABLE"
     },
     "maestro-inventory": {
       "branch": "main",
@@ -1453,5 +1453,5 @@
   ],
   "schema": 1,
   "source": "25f4b5ee14cda0bf60eff08f7a1186079c29bd5d",
-  "time": "2026-12-26T09:24:29+00:00"
+  "time": "2026-12-26T11:20:49+00:00"
 }
