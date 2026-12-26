@@ -1,5 +1,17 @@
 {
   "consumers": {
+    ".github@main": {
+      "files": {},
+      "pins": {},
+      "prs": {},
+      "sha": "25f4b5ee14cda0bf60eff08f7a1186079c29bd5d"
+    },
+    "determinate-wsl@main": {
+      "files": {},
+      "pins": {},
+      "prs": {},
+      "sha": "10c2f811d06bd4861b6f98e6b5c39351524a2021"
+    },
     "finite@main": {
       "files": {
         "finite-apparmor": "c079dcfbd4c02dec586280808dbe67d7397fd14017836fb9181471b555caf3ac",
@@ -18,8 +30,8 @@
         "finite-sensor": "6e95d35f283cfbd34435f295f99de63c10409f4d9d32592c2109ad3c5dcec4eb",
         "finite-shim": "32acc96cd68335f89ba236ec4c2b1c66907c850c227919580112a3842de43813",
         "finite-tbb": "7f9705593cea208753dba74d2f0589c0dceec8c90b190a5815cfe8fcd09ae3b4",
-        "finite-tpm": "668e3b88b6ab30f9fb614ec0adad3aca0f04698b1f39141b86cb96e6195a9d23",
-        "finite-uki": "856b64337a575ec137e2ed07a3135779f4c9bbfd63123c78ffd93b52d8614c16",
+        "finite-tpm": "177152362e43c353d51ccce4f1e8d36093f0e2e5c09561308c84000e0578bf21",
+        "finite-uki": "151c5ec4698501b36ee83c10becb1b9aa7ceea616eca534da00af4e5a37f4ffc",
         "finite-userns": "9d77f94ad022b884d511a0aa5ae28752c8de4f981094af9768e63792c7c9fe79"
       },
       "pins": {
@@ -31,7 +43,7 @@
         "legacy": "3.25.0"
       },
       "prs": {},
-      "sha": "2a95530f27672e87da0694440fa4a5dfe85f473d"
+      "sha": "b4fdb57cce0dc6cb8c8c58ef26beebc739d4d682"
     },
     "foundation@main": {
       "files": {
@@ -110,6 +122,12 @@
       "prs": {},
       "sha": "a0c267bcadb30a0a0ee647fc5fcc0ed6215a0167"
     },
+    "once-policy@main": {
+      "files": {},
+      "pins": {},
+      "prs": {},
+      "sha": "5a4234004dc9948a1d45d462f947b10411d91a33"
+    },
     "once@main": {
       "files": {
         "once-nix": "9e981e1e508ad9e3e4260000c4242e10baf6e4b973323a51394589be651d35d5"
@@ -148,8 +166,14 @@
       "sha": "bd5a1b78cef983432870ef292b8efec8a05409dd"
     }
   },
-  "discovered": "2026-12-25T23:27:26+00:00",
+  "discovered": "2026-12-26T06:27:44+00:00",
   "discovery": [
+    "finite/.github/workflows/update-determinate-nix.yml",
+    "finite/docs/ci-and-releases.md",
+    "finite/docs/finite-delivery.md",
+    "finite/docs/native-nix-resume-backport.md",
+    "finite/experiments/dakota-foundation/uki/README.md",
+    "finite/tests/ci/native-backport-watch.py",
     "xo-nixpkg/default.nix"
   ],
   "failures": [],
@@ -459,7 +483,7 @@
     },
     "finite-retry": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -488,7 +512,7 @@
       "policy": "19a49dc4566b39fb05330dfd48f8aa95125b0c98051953921f9958cc2713deba",
       "pr": null,
       "repo": "finite",
-      "status": "UPDATE_AVAILABLE"
+      "status": "OPEN"
     },
     "finite-sensor": {
       "branch": "main",
@@ -575,7 +599,7 @@
           "value": "closed"
         }
       ],
-      "fingerprint": "e2ad9aa1f5a3aa3889b6b312ff6c392593b60981a7c46defa347b6d917b3e659",
+      "fingerprint": "03a23810c9a245df0baa31dd5b7bff022af1910ae893948702556ddbf2b44b56",
       "id": "finite-tpm",
       "policy": "e4e17452d8097b5c2bd5e5cfb7113926b8f06c86194d0b4350058454f342989a",
       "pr": null,
@@ -608,7 +632,7 @@
           "value": "stable-20261222"
         }
       ],
-      "fingerprint": "85b2fc4899c65f1de0e0cbe802fe01301059520583f99b71af0c386a0fd3ddf8",
+      "fingerprint": "2d3de0f733ca469a38e7205a4c79476022f2638de3548a9c9652a796af7270f9",
       "id": "finite-uki",
       "policy": "37be57ef949e0e74822bc0350c6fdb870ceedd20b67de91d987d3205b6f64408",
       "pr": null,
@@ -1184,7 +1208,7 @@
     },
     "mish-clients": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1213,7 +1237,7 @@
       "policy": "261fd22da39bbdf6689b5bd49f41c67ab6f1da2f7962b399f1b7c8a2a564600c",
       "pr": null,
       "repo": "mish",
-      "status": "UPDATE_AVAILABLE"
+      "status": "OPEN"
     },
     "once-nix": {
       "branch": "main",
@@ -1447,5 +1471,5 @@
   ],
   "schema": 1,
   "source": "25f4b5ee14cda0bf60eff08f7a1186079c29bd5d",
-  "time": "2026-12-26T00:23:55+00:00"
+  "time": "2026-12-26T06:27:44+00:00"
 }
