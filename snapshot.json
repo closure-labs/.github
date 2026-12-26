@@ -18,7 +18,7 @@
         "finite-sensor": "6e95d35f283cfbd34435f295f99de63c10409f4d9d32592c2109ad3c5dcec4eb",
         "finite-shim": "32acc96cd68335f89ba236ec4c2b1c66907c850c227919580112a3842de43813",
         "finite-tbb": "7f9705593cea208753dba74d2f0589c0dceec8c90b190a5815cfe8fcd09ae3b4",
-        "finite-tpm": "2391c3ff857fc88ca82b52d4f5e27dc16e966f6039b8c3e1f83ed96740854456",
+        "finite-tpm": "83035718eef53b8bf30a93a81e5a1a60d35c11ba3160f13802a45ec625b36530",
         "finite-uki": "ff95521d8df8df45a9aa87ffbec59a1e05505972a18775e092b0cbe979f55a66",
         "finite-userns": "9d77f94ad022b884d511a0aa5ae28752c8de4f981094af9768e63792c7c9fe79"
       },
@@ -31,7 +31,7 @@
         "legacy": "3.25.0"
       },
       "prs": {},
-      "sha": "3853db390f6f3cecfa09485c66255abf96aeadba"
+      "sha": "f5e242d5f78fd5172d80671c3678e18619009903"
     },
     "foundation@main": {
       "files": {
@@ -562,7 +562,7 @@
     },
     "finite-tpm": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": false,
       "evidence": [
         {
@@ -581,7 +581,7 @@
           "value": "closed"
         }
       ],
-      "fingerprint": "412e52cd64df94c36335584277e0fa48587a0af1b94ab416f5252994fbf0298c",
+      "fingerprint": "21256a900ae0454ab0c5a094c8321def00dbec95f5ea0400f8ebdff82454c540",
       "id": "finite-tpm",
       "policy": "e4e17452d8097b5c2bd5e5cfb7113926b8f06c86194d0b4350058454f342989a",
       "pr": null,
@@ -1108,7 +1108,7 @@
     },
     "maestro-cxa": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": true,
       "evidence": [
         {
@@ -1122,7 +1122,7 @@
       "policy": "bbd3620a873118a79d979fcba6bd2e9451ea15c5279d82be8b6486d77543462b",
       "pr": null,
       "repo": "maestro",
-      "status": "UPDATE_AVAILABLE"
+      "status": "OPEN"
     },
     "maestro-inventory": {
       "branch": "main",
@@ -1190,7 +1190,7 @@
     },
     "mish-clients": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": false,
       "evidence": [
         {
@@ -1206,7 +1206,7 @@
         {
           "ref": "head:permissionlesstech/bitchat-android",
           "status": "HEAD",
-          "value": "1b57e8a7e7dbf357d89aba2461b28f57388f8376"
+          "value": "ee28a30a6dad134e07ca24e1d275cbec248f3053"
         },
         {
           "ref": "head:stevemoraco/bitchat-in-browser",
@@ -1214,12 +1214,12 @@
           "value": "b612d4a513ab9a585aa51a39a01076b06d2338c1"
         }
       ],
-      "fingerprint": "e28b0dd01114e40667585662411230464f52ac000d63fa5f5b32270ff5b9190c",
+      "fingerprint": "8ba3d31f0c1dc902da3c1ec2aa61fd510f8a99ecd7c84d3fb8bfdb994380787b",
       "id": "mish-clients",
       "policy": "261fd22da39bbdf6689b5bd49f41c67ab6f1da2f7962b399f1b7c8a2a564600c",
       "pr": null,
       "repo": "mish",
-      "status": "OPEN"
+      "status": "UPDATE_AVAILABLE"
     },
     "once-nix": {
       "branch": "main",
@@ -1453,5 +1453,5 @@
   ],
   "schema": 1,
   "source": "25f4b5ee14cda0bf60eff08f7a1186079c29bd5d",
-  "time": "2026-12-26T11:20:49+00:00"
+  "time": "2026-12-26T16:23:12+00:00"
 }
