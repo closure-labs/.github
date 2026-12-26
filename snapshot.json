@@ -1,17 +1,5 @@
 {
   "consumers": {
-    ".github@main": {
-      "files": {},
-      "pins": {},
-      "prs": {},
-      "sha": "25f4b5ee14cda0bf60eff08f7a1186079c29bd5d"
-    },
-    "determinate-wsl@main": {
-      "files": {},
-      "pins": {},
-      "prs": {},
-      "sha": "10c2f811d06bd4861b6f98e6b5c39351524a2021"
-    },
     "finite@main": {
       "files": {
         "finite-apparmor": "c079dcfbd4c02dec586280808dbe67d7397fd14017836fb9181471b555caf3ac",
@@ -26,12 +14,12 @@
         "finite-nix-legacy": "811de772263f5b7825749c6fccfce19bcea9667cac57f424c4260a3a9dd57ec0",
         "finite-old-boot": "de8cb0b9b1a2117eabc042278a00d608c358d99ae8f7208577fd17abc4757dca",
         "finite-recovery": "52b72193d33c0314fba49462d7e8e45a56e27d0a5cd5de0227d8936ef95e49f8",
-        "finite-retry": "4b5360a712b431bb1779814210ad1e2f1852681cadf6f2e605ff5d875eb3cdae",
+        "finite-retry": "19f4f2725f6f78bfaa35fa28f63d1b15d108ea4591ace9e670e8a51b3358e70d",
         "finite-sensor": "6e95d35f283cfbd34435f295f99de63c10409f4d9d32592c2109ad3c5dcec4eb",
         "finite-shim": "32acc96cd68335f89ba236ec4c2b1c66907c850c227919580112a3842de43813",
         "finite-tbb": "7f9705593cea208753dba74d2f0589c0dceec8c90b190a5815cfe8fcd09ae3b4",
-        "finite-tpm": "1d8a558e3d38f8af1bd9b2df49400ec0b7e2ccbced4e8ee36b41894a53fcdbcd",
-        "finite-uki": "4fda927cd1672ecebfa1d34819715e9bc9ca89679356480d5bb9577ed6a3850b",
+        "finite-tpm": "668e3b88b6ab30f9fb614ec0adad3aca0f04698b1f39141b86cb96e6195a9d23",
+        "finite-uki": "856b64337a575ec137e2ed07a3135779f4c9bbfd63123c78ffd93b52d8614c16",
         "finite-userns": "9d77f94ad022b884d511a0aa5ae28752c8de4f981094af9768e63792c7c9fe79"
       },
       "pins": {
@@ -43,7 +31,7 @@
         "legacy": "3.25.0"
       },
       "prs": {},
-      "sha": "f5d758bd830412ae7eebe58137fc87f6d5ab7509"
+      "sha": "2a95530f27672e87da0694440fa4a5dfe85f473d"
     },
     "foundation@main": {
       "files": {
@@ -122,12 +110,6 @@
       "prs": {},
       "sha": "a0c267bcadb30a0a0ee647fc5fcc0ed6215a0167"
     },
-    "once-policy@main": {
-      "files": {},
-      "pins": {},
-      "prs": {},
-      "sha": "5a4234004dc9948a1d45d462f947b10411d91a33"
-    },
     "once@main": {
       "files": {
         "once-nix": "9e981e1e508ad9e3e4260000c4242e10baf6e4b973323a51394589be651d35d5"
@@ -155,7 +137,7 @@
         "stable": "77b00ff8710d7d8d50272398575020de786813cb"
       },
       "prs": {},
-      "sha": "4ed92334ff4fcc94b491ff4b75cbb36c74a8e0c3"
+      "sha": "acc9bdf39dc4f9b47e5f339c8a6851f7afc5fd56"
     },
     "xva-ngelical@main": {
       "files": {
@@ -477,7 +459,7 @@
     },
     "finite-retry": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": false,
       "evidence": [
         {
@@ -501,12 +483,12 @@
           "value": "2.36.1"
         }
       ],
-      "fingerprint": "4cdf0ce53424188dcc1f18dad81016d70aeb15faf8d5cf24e6261f909dad74c9",
+      "fingerprint": "7ded7898cf75c2082b66480287e92d3ba3ee5b7ea48073f903d7109e15f56d18",
       "id": "finite-retry",
       "policy": "19a49dc4566b39fb05330dfd48f8aa95125b0c98051953921f9958cc2713deba",
       "pr": null,
       "repo": "finite",
-      "status": "OPEN"
+      "status": "UPDATE_AVAILABLE"
     },
     "finite-sensor": {
       "branch": "main",
@@ -574,7 +556,7 @@
     },
     "finite-tpm": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": false,
       "evidence": [
         {
@@ -593,7 +575,7 @@
           "value": "closed"
         }
       ],
-      "fingerprint": "e84ee4a4b03a67bf674ecc394f9f80b33591a0cd8c43941909ad3fe5f49b2c47",
+      "fingerprint": "e2ad9aa1f5a3aa3889b6b312ff6c392593b60981a7c46defa347b6d917b3e659",
       "id": "finite-tpm",
       "policy": "e4e17452d8097b5c2bd5e5cfb7113926b8f06c86194d0b4350058454f342989a",
       "pr": null,
@@ -602,7 +584,7 @@
     },
     "finite-uki": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": false,
       "evidence": [
         {
@@ -626,7 +608,7 @@
           "value": "stable-20261222"
         }
       ],
-      "fingerprint": "6c4b1b27bb1e32699046d2f76772ef28b0f18ca7977c132f4cf91c9be9ce2550",
+      "fingerprint": "85b2fc4899c65f1de0e0cbe802fe01301059520583f99b71af0c386a0fd3ddf8",
       "id": "finite-uki",
       "policy": "37be57ef949e0e74822bc0350c6fdb870ceedd20b67de91d987d3205b6f64408",
       "pr": null,
@@ -1202,7 +1184,7 @@
     },
     "mish-clients": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": false,
       "evidence": [
         {
@@ -1218,7 +1200,7 @@
         {
           "ref": "head:permissionlesstech/bitchat-android",
           "status": "HEAD",
-          "value": "99b1b173d4aded026ef4a2f1adc4e58879741ebf"
+          "value": "1b57e8a7e7dbf357d89aba2461b28f57388f8376"
         },
         {
           "ref": "head:stevemoraco/bitchat-in-browser",
@@ -1226,12 +1208,12 @@
           "value": "b612d4a513ab9a585aa51a39a01076b06d2338c1"
         }
       ],
-      "fingerprint": "c1afb38fe6d7227f881484551cd21430cbce29caca093046b1aa8574c5a15cda",
+      "fingerprint": "e28b0dd01114e40667585662411230464f52ac000d63fa5f5b32270ff5b9190c",
       "id": "mish-clients",
       "policy": "261fd22da39bbdf6689b5bd49f41c67ab6f1da2f7962b399f1b7c8a2a564600c",
       "pr": null,
       "repo": "mish",
-      "status": "OPEN"
+      "status": "UPDATE_AVAILABLE"
     },
     "once-nix": {
       "branch": "main",
@@ -1465,5 +1447,5 @@
   ],
   "schema": 1,
   "source": "25f4b5ee14cda0bf60eff08f7a1186079c29bd5d",
-  "time": "2026-12-25T23:27:26+00:00"
+  "time": "2026-12-26T00:23:55+00:00"
 }
