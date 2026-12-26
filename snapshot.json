@@ -1,17 +1,5 @@
 {
   "consumers": {
-    ".github@main": {
-      "files": {},
-      "pins": {},
-      "prs": {},
-      "sha": "25f4b5ee14cda0bf60eff08f7a1186079c29bd5d"
-    },
-    "determinate-wsl@main": {
-      "files": {},
-      "pins": {},
-      "prs": {},
-      "sha": "10c2f811d06bd4861b6f98e6b5c39351524a2021"
-    },
     "finite@main": {
       "files": {
         "finite-apparmor": "c079dcfbd4c02dec586280808dbe67d7397fd14017836fb9181471b555caf3ac",
@@ -101,7 +89,7 @@
       "files": {
         "maestro-boost": "4851dca32ee85514d15c549d48dca4eec0054f714380297cd6e4e42f4abf81b8",
         "maestro-build": "4851dca32ee85514d15c549d48dca4eec0054f714380297cd6e4e42f4abf81b8",
-        "maestro-cxa": "95a40d6b39e45f9a260ac52f347f104a883e8bba71d4fbcafcefa3c0ead3de1a",
+        "maestro-cxa": "ce3c4fae3bac6fcc6d2471eb7e05a9c6921302c4df70d04200e2289a71e27f3d",
         "maestro-inventory": "6846b8e71e55369c5215aa95bb73a65a1725e1f41bd7426fb8815b606b6e9d8c",
         "maestro-runtime": "4851dca32ee85514d15c549d48dca4eec0054f714380297cd6e4e42f4abf81b8",
         "maestro-xo": "8ffa5e8d70f38ffa856123042cd7decf4d395e7d876cbd4898ebd22cc3752526"
@@ -112,7 +100,7 @@
         "xo": "b7e3ed25496035880b82e0c4acd3685d37c5de63"
       },
       "prs": {},
-      "sha": "e9f85a5bc60e32478339c24a406d6f6cf949eb32"
+      "sha": "7aa20c24fb1da3da2250d5468413a77ec475d0bc"
     },
     "mish@main": {
       "files": {
@@ -121,12 +109,6 @@
       "pins": {},
       "prs": {},
       "sha": "a0c267bcadb30a0a0ee647fc5fcc0ed6215a0167"
-    },
-    "once-policy@main": {
-      "files": {},
-      "pins": {},
-      "prs": {},
-      "sha": "5a4234004dc9948a1d45d462f947b10411d91a33"
     },
     "once@main": {
       "files": {
@@ -580,7 +562,7 @@
     },
     "finite-tpm": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -608,7 +590,7 @@
     },
     "finite-uki": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1126,7 +1108,7 @@
     },
     "maestro-cxa": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": true,
       "evidence": [
         {
@@ -1135,12 +1117,12 @@
           "value": "v3.26.0"
         }
       ],
-      "fingerprint": "41c4b05c3a16640605d5e8232ffeaa731cfac6509d2c3e7bde325232cdc1e4b8",
+      "fingerprint": "9ea287108bd2558deeaaa7fc9f6d4c3b18a9e9ffb5f7fcaab06176379b299416",
       "id": "maestro-cxa",
       "policy": "bbd3620a873118a79d979fcba6bd2e9451ea15c5279d82be8b6486d77543462b",
       "pr": null,
       "repo": "maestro",
-      "status": "OPEN"
+      "status": "UPDATE_AVAILABLE"
     },
     "maestro-inventory": {
       "branch": "main",
@@ -1471,5 +1453,5 @@
   ],
   "schema": 1,
   "source": "25f4b5ee14cda0bf60eff08f7a1186079c29bd5d",
-  "time": "2026-12-26T06:27:44+00:00"
+  "time": "2026-12-26T08:24:50+00:00"
 }
