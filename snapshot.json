@@ -3,8 +3,8 @@
     "finite@main": {
       "files": {
         "finite-apparmor": "c079dcfbd4c02dec586280808dbe67d7397fd14017836fb9181471b555caf3ac",
-        "finite-camera": "5960cfaa08599d4390b475d0baa8ac382d14f4d38256128565bf96a07579cdec",
-        "finite-cvs": "7970810bb4f3f6a7a92f41cb5f9e5a42bedbcd9693b0465e3ae36e53929f48df",
+        "finite-camera": "d22a43835fd5541054021c3f479c815656c04d94d48bd3c9f374c8248a6f975e",
+        "finite-cvs": "8b74683d1453272650a063465111a26fe6068d67c86159cb2a8e52ebfb0042aa",
         "finite-home": "c6231bd1b4692eded0e462a79658ad5fcb532a881e582b78530f1ffc34fd62d4",
         "finite-importer": "5cd60bdb5fd9dfca83fd6920e1ed7554cdbd0bcdeed6167d35424714eae868b0",
         "finite-kvm": "a1508875af81fb008071eaca5e213ce99e4f3ef22cbf4b6a12aa672ec0c6e523",
@@ -18,8 +18,8 @@
         "finite-sensor": "6e95d35f283cfbd34435f295f99de63c10409f4d9d32592c2109ad3c5dcec4eb",
         "finite-shim": "32acc96cd68335f89ba236ec4c2b1c66907c850c227919580112a3842de43813",
         "finite-tbb": "7f9705593cea208753dba74d2f0589c0dceec8c90b190a5815cfe8fcd09ae3b4",
-        "finite-tpm": "177152362e43c353d51ccce4f1e8d36093f0e2e5c09561308c84000e0578bf21",
-        "finite-uki": "151c5ec4698501b36ee83c10becb1b9aa7ceea616eca534da00af4e5a37f4ffc",
+        "finite-tpm": "2391c3ff857fc88ca82b52d4f5e27dc16e966f6039b8c3e1f83ed96740854456",
+        "finite-uki": "ff95521d8df8df45a9aa87ffbec59a1e05505972a18775e092b0cbe979f55a66",
         "finite-userns": "9d77f94ad022b884d511a0aa5ae28752c8de4f981094af9768e63792c7c9fe79"
       },
       "pins": {
@@ -31,7 +31,7 @@
         "legacy": "3.25.0"
       },
       "prs": {},
-      "sha": "b4fdb57cce0dc6cb8c8c58ef26beebc739d4d682"
+      "sha": "3853db390f6f3cecfa09485c66255abf96aeadba"
     },
     "foundation@main": {
       "files": {
@@ -185,7 +185,7 @@
     },
     "finite-camera": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": false,
       "evidence": [
         {
@@ -199,7 +199,7 @@
           "value": "v0.8.0"
         }
       ],
-      "fingerprint": "ae17e2b0010e677b44a9a96634b68f9b72beb22749821a500f478434d4e5a8e9",
+      "fingerprint": "74b92a73f28fc238993ec16e2dea1ae055f9a6ea0f3ed82790cec9f0bacf0624",
       "id": "finite-camera",
       "policy": "91e4836bfbca5bfb601810ac4b3a72001fa0279f5164b48b6783c654ee1f59b0",
       "pr": null,
@@ -208,7 +208,7 @@
     },
     "finite-cvs": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": false,
       "evidence": [
         {
@@ -222,12 +222,12 @@
           "value": "stable-20261222"
         }
       ],
-      "fingerprint": "a3efae6012e9b956034e387c923eaca2354995b1224ed64eb4caf7e9bc920849",
+      "fingerprint": "a935d697ef9318ea30ee302437eea718e7d0e07455aea12b76fd0afcc6877ef2",
       "id": "finite-cvs",
       "policy": "2f3d0144fdcaa8214a2e8f4ddda1fa46a51aba1c542131fbcc8b6c5c2f65428f",
       "pr": null,
       "repo": "finite",
-      "status": "OPEN"
+      "status": "UPDATE_AVAILABLE"
     },
     "finite-home": {
       "branch": "main",
@@ -562,7 +562,7 @@
     },
     "finite-tpm": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": false,
       "evidence": [
         {
@@ -581,7 +581,7 @@
           "value": "closed"
         }
       ],
-      "fingerprint": "03a23810c9a245df0baa31dd5b7bff022af1910ae893948702556ddbf2b44b56",
+      "fingerprint": "412e52cd64df94c36335584277e0fa48587a0af1b94ab416f5252994fbf0298c",
       "id": "finite-tpm",
       "policy": "e4e17452d8097b5c2bd5e5cfb7113926b8f06c86194d0b4350058454f342989a",
       "pr": null,
@@ -590,7 +590,7 @@
     },
     "finite-uki": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": false,
       "evidence": [
         {
@@ -614,7 +614,7 @@
           "value": "stable-20261222"
         }
       ],
-      "fingerprint": "2d3de0f733ca469a38e7205a4c79476022f2638de3548a9c9652a796af7270f9",
+      "fingerprint": "b2d9a2de9b977f0f60a0d4a68cc11b77089e394ad4dfe0ceb8765c7a7a787b07",
       "id": "finite-uki",
       "policy": "37be57ef949e0e74822bc0350c6fdb870ceedd20b67de91d987d3205b6f64408",
       "pr": null,
@@ -1108,7 +1108,7 @@
     },
     "maestro-cxa": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": true,
       "evidence": [
         {
@@ -1122,7 +1122,7 @@
       "policy": "bbd3620a873118a79d979fcba6bd2e9451ea15c5279d82be8b6486d77543462b",
       "pr": null,
       "repo": "maestro",
-      "status": "UPDATE_AVAILABLE"
+      "status": "OPEN"
     },
     "maestro-inventory": {
       "branch": "main",
@@ -1453,5 +1453,5 @@
   ],
   "schema": 1,
   "source": "25f4b5ee14cda0bf60eff08f7a1186079c29bd5d",
-  "time": "2026-12-26T08:24:50+00:00"
+  "time": "2026-12-26T09:24:29+00:00"
 }
