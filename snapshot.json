@@ -1,37 +1,16 @@
 {
   "consumers": {
-    "finite@main": {
-      "files": {
-        "finite-apparmor": "c079dcfbd4c02dec586280808dbe67d7397fd14017836fb9181471b555caf3ac",
-        "finite-camera": "d22a43835fd5541054021c3f479c815656c04d94d48bd3c9f374c8248a6f975e",
-        "finite-cvs": "8b74683d1453272650a063465111a26fe6068d67c86159cb2a8e52ebfb0042aa",
-        "finite-home": "c6231bd1b4692eded0e462a79658ad5fcb532a881e582b78530f1ffc34fd62d4",
-        "finite-importer": "5cd60bdb5fd9dfca83fd6920e1ed7554cdbd0bcdeed6167d35424714eae868b0",
-        "finite-kvm": "a1508875af81fb008071eaca5e213ce99e4f3ef22cbf4b6a12aa672ec0c6e523",
-        "finite-locks": "07295509822ff0d34882bbe6bd121acea8432a13f8409e4ae069d6482fbb4383",
-        "finite-nix-community": "5927e20977609d3b3d0d18338499bd19b5f585314b340919e6a1ed3e41182af5",
-        "finite-nix-determinate": "d55711bc6bc91d7eab472831b207fd64dc9732528ad77ac08fd15a4150c312e9",
-        "finite-nix-legacy": "811de772263f5b7825749c6fccfce19bcea9667cac57f424c4260a3a9dd57ec0",
-        "finite-old-boot": "de8cb0b9b1a2117eabc042278a00d608c358d99ae8f7208577fd17abc4757dca",
-        "finite-recovery": "52b72193d33c0314fba49462d7e8e45a56e27d0a5cd5de0227d8936ef95e49f8",
-        "finite-retry": "19f4f2725f6f78bfaa35fa28f63d1b15d108ea4591ace9e670e8a51b3358e70d",
-        "finite-sensor": "6e95d35f283cfbd34435f295f99de63c10409f4d9d32592c2109ad3c5dcec4eb",
-        "finite-shim": "32acc96cd68335f89ba236ec4c2b1c66907c850c227919580112a3842de43813",
-        "finite-tbb": "7f9705593cea208753dba74d2f0589c0dceec8c90b190a5815cfe8fcd09ae3b4",
-        "finite-tpm": "83035718eef53b8bf30a93a81e5a1a60d35c11ba3160f13802a45ec625b36530",
-        "finite-uki": "ff95521d8df8df45a9aa87ffbec59a1e05505972a18775e092b0cbe979f55a66",
-        "finite-userns": "9d77f94ad022b884d511a0aa5ae28752c8de4f981094af9768e63792c7c9fe79"
-      },
-      "pins": {
-        "community": "2.36.1",
-        "dakota": "stable-20261222",
-        "determinate": "3.25.0",
-        "foundation": "7350db496c229ecc82cf4bdb2fc2b09824180da2",
-        "importer": "1.17.1",
-        "legacy": "3.25.0"
-      },
+    ".github@main": {
+      "files": {},
+      "pins": {},
       "prs": {},
-      "sha": "f5e242d5f78fd5172d80671c3678e18619009903"
+      "sha": "25f4b5ee14cda0bf60eff08f7a1186079c29bd5d"
+    },
+    "determinate-wsl@main": {
+      "files": {},
+      "pins": {},
+      "prs": {},
+      "sha": "10c2f811d06bd4861b6f98e6b5c39351524a2021"
     },
     "foundation@main": {
       "files": {
@@ -100,7 +79,7 @@
         "xo": "b7e3ed25496035880b82e0c4acd3685d37c5de63"
       },
       "prs": {},
-      "sha": "ac35a1745f781587ca56f698a20b9cc26321a2f9"
+      "sha": "65a6027d921a73f1d1d5218b2ca4234b508f2c01"
     },
     "mish@main": {
       "files": {
@@ -109,6 +88,12 @@
       "pins": {},
       "prs": {},
       "sha": "a0c267bcadb30a0a0ee647fc5fcc0ed6215a0167"
+    },
+    "once-policy@main": {
+      "files": {},
+      "pins": {},
+      "prs": {},
+      "sha": "5a4234004dc9948a1d45d462f947b10411d91a33"
     },
     "once@main": {
       "files": {
@@ -148,17 +133,13 @@
       "sha": "bd5a1b78cef983432870ef292b8efec8a05409dd"
     }
   },
-  "discovered": "2026-12-26T06:27:44+00:00",
+  "discovered": null,
   "discovery": [
-    "finite/.github/workflows/update-determinate-nix.yml",
-    "finite/docs/ci-and-releases.md",
-    "finite/docs/finite-delivery.md",
-    "finite/docs/native-nix-resume-backport.md",
-    "finite/experiments/dakota-foundation/uki/README.md",
-    "finite/tests/ci/native-backport-watch.py",
     "xo-nixpkg/default.nix"
   ],
-  "failures": [],
+  "failures": [
+    "finite@main"
+  ],
   "records": {
     "finite-apparmor": {
       "branch": "main",
@@ -176,12 +157,11 @@
           "value": "merged"
         }
       ],
-      "fingerprint": "1d6689a0f826f4e372c40e1372f3871a84afd54629295883b6544d7adf0e42bf",
       "id": "finite-apparmor",
+      "lastGood": "MERGED",
       "policy": "9eab1670e7bb98d214893b4c9917a5cbcb3a5800c2afaa76675e0e6b9e6d54cc",
-      "pr": null,
       "repo": "finite",
-      "status": "MERGED"
+      "status": "UNKNOWN"
     },
     "finite-camera": {
       "branch": "main",
@@ -199,12 +179,11 @@
           "value": "v0.8.0"
         }
       ],
-      "fingerprint": "74b92a73f28fc238993ec16e2dea1ae055f9a6ea0f3ed82790cec9f0bacf0624",
       "id": "finite-camera",
+      "lastGood": "OPEN",
       "policy": "91e4836bfbca5bfb601810ac4b3a72001fa0279f5164b48b6783c654ee1f59b0",
-      "pr": null,
       "repo": "finite",
-      "status": "OPEN"
+      "status": "UNKNOWN"
     },
     "finite-cvs": {
       "branch": "main",
@@ -222,12 +201,11 @@
           "value": "stable-20261222"
         }
       ],
-      "fingerprint": "a935d697ef9318ea30ee302437eea718e7d0e07455aea12b76fd0afcc6877ef2",
       "id": "finite-cvs",
+      "lastGood": "OPEN",
       "policy": "2f3d0144fdcaa8214a2e8f4ddda1fa46a51aba1c542131fbcc8b6c5c2f65428f",
-      "pr": null,
       "repo": "finite",
-      "status": "OPEN"
+      "status": "UNKNOWN"
     },
     "finite-home": {
       "branch": "main",
@@ -240,12 +218,11 @@
           "value": "open"
         }
       ],
-      "fingerprint": "6c6e248eb2df9211b1184337af04ee01b322d83b509b506c52c0aaa288603eca",
       "id": "finite-home",
+      "lastGood": "OPEN",
       "policy": "9996792a38c85344fce6d7d9d8cbf94e57e2e8e380e00e5ba77255834ff4e7e2",
-      "pr": null,
       "repo": "finite",
-      "status": "OPEN"
+      "status": "UNKNOWN"
     },
     "finite-importer": {
       "branch": "main",
@@ -263,12 +240,11 @@
           "value": "v1.17.7"
         }
       ],
-      "fingerprint": "8c095104f1a0ee0c3baa625d01950b9f03a188f3d19995fec54a4f92fcf6fc34",
       "id": "finite-importer",
+      "lastGood": "MERGED",
       "policy": "6fc7013607d3c62a7fe37f92a1a653fd467d37212dcd4cc37d6ea4b10c936d69",
-      "pr": null,
       "repo": "finite",
-      "status": "MERGED"
+      "status": "UNKNOWN"
     },
     "finite-kvm": {
       "branch": "main",
@@ -296,12 +272,11 @@
           "value": "2.36.1"
         }
       ],
-      "fingerprint": "6cdeafa1721a33df60ed6df8703236a9b4105bf1ecebc4f99c8b75cef6c127eb",
       "id": "finite-kvm",
+      "lastGood": "OPEN",
       "policy": "1710333cd63e5e8171806da2afd8dd5018f1f13639f7c95902e3a0073cb69907",
-      "pr": null,
       "repo": "finite",
-      "status": "OPEN"
+      "status": "UNKNOWN"
     },
     "finite-locks": {
       "branch": "main",
@@ -329,12 +304,11 @@
           "value": "2.36.1"
         }
       ],
-      "fingerprint": "53534dc096b268e7f7a604829fd79312b02b24396bbf320a51adcbd39be536fa",
       "id": "finite-locks",
+      "lastGood": "OPEN",
       "policy": "55df553ea99d9acf0346046cae6fd169060aa2bbfb628d74260849fcaa3c732c",
-      "pr": null,
       "repo": "finite",
-      "status": "OPEN"
+      "status": "UNKNOWN"
     },
     "finite-nix-community": {
       "branch": "main",
@@ -362,17 +336,16 @@
           "value": "2.36.1"
         }
       ],
-      "fingerprint": "50a377cf0bf7874be4a31437bf11230528045f93a55bd243f3ec34f3d9244f8e",
       "id": "finite-nix-community",
+      "lastGood": "OPEN",
       "policy": "67f80d5639cc082b726585fa7ec506830c8449de85c873b1b24e5f5ac3bddc84",
-      "pr": null,
       "repo": "finite",
-      "status": "OPEN"
+      "status": "UNKNOWN"
     },
     "finite-nix-determinate": {
       "branch": "main",
       "changed": false,
-      "eligible": true,
+      "eligible": false,
       "evidence": [
         {
           "ref": "issue:DeterminateSystems/nix-src#750",
@@ -395,12 +368,11 @@
           "value": "v3.26.0"
         }
       ],
-      "fingerprint": "1fc7951f58adb90fbaaafddcfbffb2e417660fb7873eab7fcf583c78da9637ed",
       "id": "finite-nix-determinate",
+      "lastGood": "UPDATE_AVAILABLE",
       "policy": "a7a5998c8b1bed410732f8aef8f32e23ce57b1d35e6aa058cb1fd52d0a3ddc22",
-      "pr": null,
       "repo": "finite",
-      "status": "UPDATE_AVAILABLE"
+      "status": "UNKNOWN"
     },
     "finite-nix-legacy": {
       "branch": "main",
@@ -428,12 +400,11 @@
           "value": "v3.26.0"
         }
       ],
-      "fingerprint": "680789a73cda54c26c98b4a87e80ac139d7a28357fafd86c9fb88c4a3815017c",
       "id": "finite-nix-legacy",
+      "lastGood": "UPDATE_AVAILABLE",
       "policy": "a1666bafb1547d427bef7c2b37d56f64d4c45b70b4f47ea439b073d30b693f55",
-      "pr": null,
       "repo": "finite",
-      "status": "UPDATE_AVAILABLE"
+      "status": "UNKNOWN"
     },
     "finite-old-boot": {
       "branch": "main",
@@ -456,12 +427,11 @@
           "value": "open"
         }
       ],
-      "fingerprint": "b66d9ddaac8a140afee2577e890559f35b268f5d6514b7955125f3fe5d11eb92",
       "id": "finite-recovery",
+      "lastGood": "OPEN",
       "policy": "480c8286aa60c675b64310b115dbb19b92d80d6087b1b8ea58e93ca8fc011ac4",
-      "pr": null,
       "repo": "finite",
-      "status": "OPEN"
+      "status": "UNKNOWN"
     },
     "finite-retry": {
       "branch": "main",
@@ -489,12 +459,11 @@
           "value": "2.36.1"
         }
       ],
-      "fingerprint": "7ded7898cf75c2082b66480287e92d3ba3ee5b7ea48073f903d7109e15f56d18",
       "id": "finite-retry",
+      "lastGood": "OPEN",
       "policy": "19a49dc4566b39fb05330dfd48f8aa95125b0c98051953921f9958cc2713deba",
-      "pr": null,
       "repo": "finite",
-      "status": "OPEN"
+      "status": "UNKNOWN"
     },
     "finite-sensor": {
       "branch": "main",
@@ -507,12 +476,11 @@
           "value": "v0.8.0"
         }
       ],
-      "fingerprint": "ff2dfb7e43192aa7ab4ce32d37c3203d19a8c5dfae326c6eb264125ecc79d403",
       "id": "finite-sensor",
+      "lastGood": "OPEN",
       "policy": "f43f86283da3d5d3a22d7b73b9de725a7fea00c7909c0c5e1974c6a374357b5d",
-      "pr": null,
       "repo": "finite",
-      "status": "OPEN"
+      "status": "UNKNOWN"
     },
     "finite-shim": {
       "branch": "main",
@@ -525,12 +493,11 @@
           "value": "open"
         }
       ],
-      "fingerprint": "8969631e79711323065acab067b57da5ba62edc618a7e75ff2dc636a0a8983c7",
       "id": "finite-shim",
+      "lastGood": "OPEN",
       "policy": "bdc256f864127332223df22e3f280ab375c5d7c26152e8051da9dfdec3892865",
-      "pr": null,
       "repo": "finite",
-      "status": "OPEN"
+      "status": "UNKNOWN"
     },
     "finite-tbb": {
       "branch": "main",
@@ -553,12 +520,11 @@
           "value": "v2023.3.0"
         }
       ],
-      "fingerprint": "ff88e96621570c251c05d3750c927f2834d29e2a8f183b3124ec1e2ee562bd69",
       "id": "finite-tbb",
+      "lastGood": "OPEN",
       "policy": "1869aa8d1200e78a6a6651f828ab1d9aff4ccdf9e574e2d996ada5e81c448e8f",
-      "pr": null,
       "repo": "finite",
-      "status": "OPEN"
+      "status": "UNKNOWN"
     },
     "finite-tpm": {
       "branch": "main",
@@ -581,12 +547,11 @@
           "value": "closed"
         }
       ],
-      "fingerprint": "21256a900ae0454ab0c5a094c8321def00dbec95f5ea0400f8ebdff82454c540",
       "id": "finite-tpm",
+      "lastGood": "OPEN",
       "policy": "e4e17452d8097b5c2bd5e5cfb7113926b8f06c86194d0b4350058454f342989a",
-      "pr": null,
       "repo": "finite",
-      "status": "OPEN"
+      "status": "UNKNOWN"
     },
     "finite-uki": {
       "branch": "main",
@@ -614,12 +579,11 @@
           "value": "stable-20261222"
         }
       ],
-      "fingerprint": "b2d9a2de9b977f0f60a0d4a68cc11b77089e394ad4dfe0ceb8765c7a7a787b07",
       "id": "finite-uki",
+      "lastGood": "OPEN",
       "policy": "37be57ef949e0e74822bc0350c6fdb870ceedd20b67de91d987d3205b6f64408",
-      "pr": null,
       "repo": "finite",
-      "status": "OPEN"
+      "status": "UNKNOWN"
     },
     "finite-userns": {
       "branch": "main",
@@ -647,12 +611,11 @@
           "value": "2.36.1"
         }
       ],
-      "fingerprint": "96dab425c6e1ec8970426210c3ec99107ac7bdb7c7b2c118b0e03e9a7f0933d5",
       "id": "finite-userns",
+      "lastGood": "OPEN",
       "policy": "1a51009dfa5f8a4ef40257d05d7d73f74bdbde987be803b582166c9b2265dec3",
-      "pr": null,
       "repo": "finite",
-      "status": "OPEN"
+      "status": "UNKNOWN"
     },
     "foundation-activation": {
       "branch": "main",
@@ -1029,31 +992,31 @@
     },
     "libvhdi-release": {
       "branch": "main",
-      "changed": false,
-      "eligible": false,
+      "changed": true,
+      "eligible": true,
       "evidence": [
         {
           "ref": "issue:libyal/libvhdi#24",
-          "status": "OPEN",
-          "value": "open"
+          "status": "CLOSED",
+          "value": "closed"
         },
         {
           "ref": "release:libyal/libvhdi#25",
-          "status": "OPEN",
-          "value": "open"
+          "status": "DECLINED",
+          "value": "closed"
         },
         {
           "ref": "tag:libyal/libvhdi",
           "status": "VERSION",
-          "value": "20260901"
+          "value": "20261228"
         }
       ],
-      "fingerprint": "732aac8cd1ad5ce976b8cea5fd6b84603b6fc1b59de4ff2297f19dc32a058fa2",
+      "fingerprint": "f72049b9306520072750100fadb7a43cc2eba0777385d7dd9398cfd46ba6d446",
       "id": "libvhdi-release",
       "policy": "2fc263ae09ffeb018527c4da620e48a965eecd9138a756d3c3a474f917c0e767",
       "pr": null,
       "repo": "libvhdi-nixpkg",
-      "status": "OPEN"
+      "status": "UPDATE_AVAILABLE"
     },
     "maestro-boost": {
       "branch": "main",
@@ -1167,13 +1130,13 @@
     },
     "maestro-xo": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": false,
       "evidence": [
         {
           "ref": "pr:libyal/libvhdi#25",
-          "status": "OPEN",
-          "value": "open"
+          "status": "DECLINED",
+          "value": "closed"
         },
         {
           "ref": "tag:closure-labs/xo-nixpkg",
@@ -1181,12 +1144,12 @@
           "value": "v6.11.0"
         }
       ],
-      "fingerprint": "35b0638e0972e3ab462819fd9875d4039823696790184f55af2aa841a2f91cfa",
+      "fingerprint": "e10a12b368824c83eda3d19b466254df27486c8933dc3228a1d8ad1f0393f400",
       "id": "maestro-xo",
       "policy": "03100b642f29b52d540a049e93aac4bae075c055bb2a11b6e158cd37895863d9",
       "pr": null,
       "repo": "maestro",
-      "status": "OPEN"
+      "status": "UPDATE_AVAILABLE"
     },
     "mish-clients": {
       "branch": "main",
@@ -1206,7 +1169,7 @@
         {
           "ref": "head:permissionlesstech/bitchat-android",
           "status": "HEAD",
-          "value": "77e20d25863c6476506f041d1d3644561aa22783"
+          "value": "98cc0f86c304937996666373c08c14b034d037af"
         },
         {
           "ref": "head:stevemoraco/bitchat-in-browser",
@@ -1214,7 +1177,7 @@
           "value": "b612d4a513ab9a585aa51a39a01076b06d2338c1"
         }
       ],
-      "fingerprint": "9839395d74cd5d779c17714126303ba773f977d8d37e271335df2f67f660b308",
+      "fingerprint": "47a50eded15cd1e27469ae34af8451dfdfe88045f212ab392eb43e8c7bc6aa74",
       "id": "mish-clients",
       "policy": "261fd22da39bbdf6689b5bd49f41c67ab6f1da2f7962b399f1b7c8a2a564600c",
       "pr": null,
@@ -1246,7 +1209,7 @@
     },
     "xo-fuse": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": true,
       "evidence": [
         {
@@ -1257,7 +1220,7 @@
         {
           "ref": "head:vatesfr/xen-orchestra",
           "status": "HEAD",
-          "value": "abebeb4ff191b6507e7b52f5d1c74bdf6e200894"
+          "value": "fceffcc532adfdf33270c1be2dd12f677a900f24"
         },
         {
           "ref": "pr:vatesfr/xen-orchestra#10609",
@@ -1265,34 +1228,34 @@
           "value": "open"
         }
       ],
-      "fingerprint": "85cf7216686b86ec8a7660653f88d4bc802053f81e274592e43752ac0bd897e1",
+      "fingerprint": "fef6b8ea714d7d35431f667fe714536534a754bcc46733bfebe82d9114df09d1",
       "id": "xo-fuse",
       "policy": "83647db49470e63e37d17c7f2215a3aba30ff488c58e0f459982f1bb62b95449",
       "pr": null,
       "repo": "xo-nixpkg",
-      "status": "OPEN"
+      "status": "UPDATE_AVAILABLE"
     },
     "xo-isolation": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": false,
       "evidence": [
         {
           "ref": "head:vatesfr/xen-orchestra",
           "status": "HEAD",
-          "value": "abebeb4ff191b6507e7b52f5d1c74bdf6e200894"
+          "value": "fceffcc532adfdf33270c1be2dd12f677a900f24"
         }
       ],
-      "fingerprint": "032b2086bd7d4f88d72317b7a204424c02838d6bb281b9169f6c32cc406f1add",
+      "fingerprint": "f89b9539a097c59bfbec11394bd4b95f99f9d24e463650730ae3583204cc5fc2",
       "id": "xo-isolation",
       "policy": "686758d1eab808c0a43eee7506e9df1c7e1df3746097613ca0f7acf2760dafe8",
       "pr": null,
       "repo": "xo-nixpkg",
-      "status": "OPEN"
+      "status": "UPDATE_AVAILABLE"
     },
     "xo-libvhdi": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": true,
       "evidence": [
         {
@@ -1302,11 +1265,11 @@
         },
         {
           "ref": "pr:libyal/libvhdi#25",
-          "status": "OPEN",
-          "value": "open"
+          "status": "DECLINED",
+          "value": "closed"
         }
       ],
-      "fingerprint": "1bb7239f40cb6215dd1cae6c4ee2da4395b47520073372a3ba70a7de1e2946b9",
+      "fingerprint": "79c3eebc283063aed2994d087966f0d28ae86ba1e6bdb39b906e2967e54c034b",
       "id": "xo-libvhdi",
       "policy": "564d93f9d4252f50a3885f23187ff4581e959b6524e375b22ea9e19d8093abdf",
       "pr": null,
@@ -1343,39 +1306,39 @@
     },
     "xo-packaging": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": false,
       "evidence": [
         {
           "ref": "head:vatesfr/xen-orchestra",
           "status": "HEAD",
-          "value": "abebeb4ff191b6507e7b52f5d1c74bdf6e200894"
+          "value": "fceffcc532adfdf33270c1be2dd12f677a900f24"
         }
       ],
-      "fingerprint": "2537c0887e9ea7eda1586a8f62954e50e80b51b804042790a17d8d243ff08d4f",
+      "fingerprint": "d557174ee9552c56a53921e6df794bb7e0911aed66701c6fcd32b53fb1f98f2f",
       "id": "xo-packaging",
       "policy": "147267c7ce4e03f8ecd9280bf3fa834a0efc5f56258ff4f8dfeb065b0b60ae6d",
       "pr": null,
       "repo": "xo-nixpkg",
-      "status": "OPEN"
+      "status": "UPDATE_AVAILABLE"
     },
     "xo-permissions": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": true,
       "evidence": [
         {
           "ref": "head:vatesfr/xen-orchestra",
           "status": "HEAD",
-          "value": "abebeb4ff191b6507e7b52f5d1c74bdf6e200894"
+          "value": "fceffcc532adfdf33270c1be2dd12f677a900f24"
         }
       ],
-      "fingerprint": "95be876932e668f1c0c2f2a4a7923c734d061a76743971630dd76118aeb76095",
+      "fingerprint": "4a0c1e2fc09521a9c2f6edc82695798beb46357e1d8b20bc422da8c7f379fef7",
       "id": "xo-permissions",
       "policy": "0e6fbd63cb435f6052b0a2abfbabcc1e6b04d8636a859a7bb87c61fbe59769f3",
       "pr": null,
       "repo": "xo-nixpkg",
-      "status": "OPEN"
+      "status": "UPDATE_AVAILABLE"
     },
     "xo-restore": {
       "branch": "main",
@@ -1415,7 +1378,7 @@
     },
     "xva-ahci": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": false,
       "evidence": [
         {
@@ -1426,15 +1389,15 @@
         {
           "ref": "head:xapi-project/xen-api",
           "status": "HEAD",
-          "value": "cf9d60c85da1fe4ae32c278b7400534f59d2c54e"
+          "value": "a1da8ae7875e4c5f341b0770ecfd9ac6d2c34e76"
         }
       ],
-      "fingerprint": "5edc14267523c2d49986583d40e1ba683f19572ead33fd50d1eeb05a4dabbeab",
+      "fingerprint": "50dc16d0082d92678007cc3e2a18d4c8ddc17b45f8a8056bbe30175d25a3eea2",
       "id": "xva-ahci",
       "policy": "ba9d44a561a1a37b4da7f45444708860cf63814b5f48496a93c1d84353344339",
       "pr": null,
       "repo": "xva-ngelical",
-      "status": "OPEN"
+      "status": "UPDATE_AVAILABLE"
     }
   },
   "repositories": [
@@ -1453,5 +1416,5 @@
   ],
   "schema": 1,
   "source": "25f4b5ee14cda0bf60eff08f7a1186079c29bd5d",
-  "time": "2026-12-27T11:27:41+00:00"
+  "time": "2026-12-28T13:41:44+00:00"
 }
