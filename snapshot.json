@@ -30,7 +30,7 @@
         "nixpkgs-weekly": "a349d4b3ce421fa2a68b233bf13609665ebf0884"
       },
       "prs": {},
-      "sha": "447df3aa1d31b78e06023adb2125dca42c36ca29"
+      "sha": "9c3b47cf9670f92f684b4cde1a7b7a60ec406141"
     },
     "foundation@release-0.6": {
       "files": {
@@ -665,39 +665,39 @@
     },
     "foundation-chatgpt": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": false,
       "evidence": [
         {
           "ref": "head:csoftware-arigpt/nixos-chatgpt",
           "status": "HEAD",
-          "value": "d32fc0a12c3fe56b4c1dec6aff6d5bdee44103a1"
+          "value": "fdd70e13a533c922b2d229721576ef76d14eb300"
         }
       ],
-      "fingerprint": "7ca89e15832c4037a784ea4669614a60df36fbd592bb1f4dfa631baaf48b0ac4",
+      "fingerprint": "d067b095fc43e61706b0579713fde88c3b11885dc1a84dec1d8e76206932fa59",
       "id": "foundation-chatgpt",
       "policy": "c3de7d66e5e3be4c68aacc5c3d646340d2cfec17254a831291f62d49a6fd7e14",
       "pr": null,
       "repo": "foundation",
-      "status": "OPEN"
+      "status": "UPDATE_AVAILABLE"
     },
     "foundation-chatgpt@release-0.6": {
       "branch": "release-0.6",
-      "changed": false,
+      "changed": true,
       "eligible": false,
       "evidence": [
         {
           "ref": "head:csoftware-arigpt/nixos-chatgpt",
           "status": "HEAD",
-          "value": "d32fc0a12c3fe56b4c1dec6aff6d5bdee44103a1"
+          "value": "fdd70e13a533c922b2d229721576ef76d14eb300"
         }
       ],
-      "fingerprint": "a9ab926ab0f38da48a903eeaaa8bb7b095f35510467f1c7037bf291c2304aaa2",
+      "fingerprint": "12c1cfad9c9f29fd9ff6c37a7a3ace8a89b0121c8d8349ba853b835c9a35abb3",
       "id": "foundation-chatgpt",
       "policy": "c3de7d66e5e3be4c68aacc5c3d646340d2cfec17254a831291f62d49a6fd7e14",
       "pr": null,
       "repo": "foundation",
-      "status": "OPEN"
+      "status": "UPDATE_AVAILABLE"
     },
     "foundation-chromium": {
       "branch": "main",
@@ -992,7 +992,7 @@
     },
     "libvhdi-release": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": true,
       "evidence": [
         {
@@ -1130,7 +1130,7 @@
     },
     "maestro-xo": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1149,7 +1149,7 @@
       "policy": "03100b642f29b52d540a049e93aac4bae075c055bb2a11b6e158cd37895863d9",
       "pr": null,
       "repo": "maestro",
-      "status": "UPDATE_AVAILABLE"
+      "status": "OPEN"
     },
     "mish-clients": {
       "branch": "main",
@@ -1164,7 +1164,7 @@
         {
           "ref": "head:permissionlesstech/bitchat",
           "status": "HEAD",
-          "value": "18cfe41e06418dd5aec1818c29a17c765a8dd5de"
+          "value": "0bfab455b20cd2d191aa467a541b027ed29f8a90"
         },
         {
           "ref": "head:permissionlesstech/bitchat-android",
@@ -1177,7 +1177,7 @@
           "value": "b612d4a513ab9a585aa51a39a01076b06d2338c1"
         }
       ],
-      "fingerprint": "47a50eded15cd1e27469ae34af8451dfdfe88045f212ab392eb43e8c7bc6aa74",
+      "fingerprint": "d7b8f91ef65b5ffb355561178dd9a03c1e0b4be14c25786712e04f39d8e7d62f",
       "id": "mish-clients",
       "policy": "261fd22da39bbdf6689b5bd49f41c67ab6f1da2f7962b399f1b7c8a2a564600c",
       "pr": null,
@@ -1220,7 +1220,7 @@
         {
           "ref": "head:vatesfr/xen-orchestra",
           "status": "HEAD",
-          "value": "fceffcc532adfdf33270c1be2dd12f677a900f24"
+          "value": "ea3d19a93bb5ea49752fd2e4b20f447e589c67aa"
         },
         {
           "ref": "pr:vatesfr/xen-orchestra#10609",
@@ -1228,7 +1228,7 @@
           "value": "open"
         }
       ],
-      "fingerprint": "fef6b8ea714d7d35431f667fe714536534a754bcc46733bfebe82d9114df09d1",
+      "fingerprint": "e46d8b7fdead52f9bc0ef807d5a1959ba061ba843901390d01c61698572bfdbd",
       "id": "xo-fuse",
       "policy": "83647db49470e63e37d17c7f2215a3aba30ff488c58e0f459982f1bb62b95449",
       "pr": null,
@@ -1243,10 +1243,10 @@
         {
           "ref": "head:vatesfr/xen-orchestra",
           "status": "HEAD",
-          "value": "fceffcc532adfdf33270c1be2dd12f677a900f24"
+          "value": "ea3d19a93bb5ea49752fd2e4b20f447e589c67aa"
         }
       ],
-      "fingerprint": "f89b9539a097c59bfbec11394bd4b95f99f9d24e463650730ae3583204cc5fc2",
+      "fingerprint": "7729c27df476ec6427ee54d00ae76616b3ef2eaa58aef9e1f1f2efad28fa3382",
       "id": "xo-isolation",
       "policy": "686758d1eab808c0a43eee7506e9df1c7e1df3746097613ca0f7acf2760dafe8",
       "pr": null,
@@ -1255,7 +1255,7 @@
     },
     "xo-libvhdi": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": true,
       "evidence": [
         {
@@ -1312,10 +1312,10 @@
         {
           "ref": "head:vatesfr/xen-orchestra",
           "status": "HEAD",
-          "value": "fceffcc532adfdf33270c1be2dd12f677a900f24"
+          "value": "ea3d19a93bb5ea49752fd2e4b20f447e589c67aa"
         }
       ],
-      "fingerprint": "d557174ee9552c56a53921e6df794bb7e0911aed66701c6fcd32b53fb1f98f2f",
+      "fingerprint": "de6f02fe99d00a58db30bb1f5224c4c6ca2e270d8924c235be9cdd5752a95632",
       "id": "xo-packaging",
       "policy": "147267c7ce4e03f8ecd9280bf3fa834a0efc5f56258ff4f8dfeb065b0b60ae6d",
       "pr": null,
@@ -1330,10 +1330,10 @@
         {
           "ref": "head:vatesfr/xen-orchestra",
           "status": "HEAD",
-          "value": "fceffcc532adfdf33270c1be2dd12f677a900f24"
+          "value": "ea3d19a93bb5ea49752fd2e4b20f447e589c67aa"
         }
       ],
-      "fingerprint": "4a0c1e2fc09521a9c2f6edc82695798beb46357e1d8b20bc422da8c7f379fef7",
+      "fingerprint": "6d781c3b41d2de797f18f97a5ddce0b62aadb969562881b4ba8f4db30ee7fc6e",
       "id": "xo-permissions",
       "policy": "0e6fbd63cb435f6052b0a2abfbabcc1e6b04d8636a859a7bb87c61fbe59769f3",
       "pr": null,
@@ -1342,39 +1342,39 @@
     },
     "xo-restore": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": false,
       "evidence": [
         {
           "ref": "pr:vatesfr/xen-orchestra#11091",
-          "status": "OPEN",
-          "value": "open"
+          "status": "MERGED",
+          "value": "merged"
         }
       ],
-      "fingerprint": "dd5ac0ebb6d7e0214dee4b40a4ec1f73c7497831ddec868d2f64e44e83c787f4",
+      "fingerprint": "114a7041eb61ee0ecde22686d9063ca215a66c293ae2aa928d62628671aefb3a",
       "id": "xo-restore",
       "policy": "e56956982ed1495f96ef58a46a39ebb8f54a71f742d864d5ae31debb76ded959",
       "pr": null,
       "repo": "xo-nixpkg",
-      "status": "OPEN"
+      "status": "MERGED"
     },
     "xo-retention": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": false,
       "evidence": [
         {
           "ref": "pr:vatesfr/xen-orchestra#11137",
-          "status": "OPEN",
-          "value": "open"
+          "status": "MERGED",
+          "value": "merged"
         }
       ],
-      "fingerprint": "50a912e37e0925ffe25977080e4adb181f5243fed18740dea3f365ea97fa5706",
+      "fingerprint": "90b7b5d5a20fcf2d92a7828a86114a4775a6142f97fd93cae693fb5df8ae69a0",
       "id": "xo-retention",
       "policy": "d77ae7220af37a77c5f29c85e2b7fba51e69db09f239d59769ff5499d5acad0e",
       "pr": null,
       "repo": "xo-nixpkg",
-      "status": "OPEN"
+      "status": "MERGED"
     },
     "xva-ahci": {
       "branch": "main",
@@ -1389,10 +1389,10 @@
         {
           "ref": "head:xapi-project/xen-api",
           "status": "HEAD",
-          "value": "a1da8ae7875e4c5f341b0770ecfd9ac6d2c34e76"
+          "value": "f9a63c843df1ff1e154397d9876760f588dd5138"
         }
       ],
-      "fingerprint": "50dc16d0082d92678007cc3e2a18d4c8ddc17b45f8a8056bbe30175d25a3eea2",
+      "fingerprint": "363146c3a9f1de3deb5422a073ade38ec53d9d7065c24f6778a94417b6715d51",
       "id": "xva-ahci",
       "policy": "ba9d44a561a1a37b4da7f45444708860cf63814b5f48496a93c1d84353344339",
       "pr": null,
@@ -1416,5 +1416,5 @@
   ],
   "schema": 1,
   "source": "25f4b5ee14cda0bf60eff08f7a1186079c29bd5d",
-  "time": "2026-12-28T13:41:44+00:00"
+  "time": "2026-12-29T13:02:21+00:00"
 }
