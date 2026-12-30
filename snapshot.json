@@ -30,7 +30,7 @@
         "nixpkgs-weekly": "a349d4b3ce421fa2a68b233bf13609665ebf0884"
       },
       "prs": {},
-      "sha": "9c3b47cf9670f92f684b4cde1a7b7a60ec406141"
+      "sha": "cf412fb122a2b8f96dd96f59f58f99d81801bf17"
     },
     "foundation@release-0.6": {
       "files": {
@@ -665,7 +665,7 @@
     },
     "foundation-chatgpt": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -679,11 +679,11 @@
       "policy": "c3de7d66e5e3be4c68aacc5c3d646340d2cfec17254a831291f62d49a6fd7e14",
       "pr": null,
       "repo": "foundation",
-      "status": "UPDATE_AVAILABLE"
+      "status": "OPEN"
     },
     "foundation-chatgpt@release-0.6": {
       "branch": "release-0.6",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -697,7 +697,7 @@
       "policy": "c3de7d66e5e3be4c68aacc5c3d646340d2cfec17254a831291f62d49a6fd7e14",
       "pr": null,
       "repo": "foundation",
-      "status": "UPDATE_AVAILABLE"
+      "status": "OPEN"
     },
     "foundation-chromium": {
       "branch": "main",
@@ -1159,17 +1159,17 @@
         {
           "ref": "head:BarefootJoey/witchat",
           "status": "HEAD",
-          "value": "905f17d322752554e077a5a0e774555c38417e50"
+          "value": "712d2a45ac04c156ead993483951a021292a085a"
         },
         {
           "ref": "head:permissionlesstech/bitchat",
           "status": "HEAD",
-          "value": "0bfab455b20cd2d191aa467a541b027ed29f8a90"
+          "value": "3b6fdb558eb5c0c4128238c1742b44a72647c637"
         },
         {
           "ref": "head:permissionlesstech/bitchat-android",
           "status": "HEAD",
-          "value": "98cc0f86c304937996666373c08c14b034d037af"
+          "value": "7ca7f9ad587cd7f6a52cae993192167a0c050be8"
         },
         {
           "ref": "head:stevemoraco/bitchat-in-browser",
@@ -1177,7 +1177,7 @@
           "value": "b612d4a513ab9a585aa51a39a01076b06d2338c1"
         }
       ],
-      "fingerprint": "d7b8f91ef65b5ffb355561178dd9a03c1e0b4be14c25786712e04f39d8e7d62f",
+      "fingerprint": "429f3f91878d9de75d860b9404e42b534c8b2dbcf050aba446074ef1e853b929",
       "id": "mish-clients",
       "policy": "261fd22da39bbdf6689b5bd49f41c67ab6f1da2f7962b399f1b7c8a2a564600c",
       "pr": null,
@@ -1220,7 +1220,7 @@
         {
           "ref": "head:vatesfr/xen-orchestra",
           "status": "HEAD",
-          "value": "ea3d19a93bb5ea49752fd2e4b20f447e589c67aa"
+          "value": "5b56160ef2006be73e6395f6c6b1e1a4fdacf0e2"
         },
         {
           "ref": "pr:vatesfr/xen-orchestra#10609",
@@ -1228,7 +1228,7 @@
           "value": "open"
         }
       ],
-      "fingerprint": "e46d8b7fdead52f9bc0ef807d5a1959ba061ba843901390d01c61698572bfdbd",
+      "fingerprint": "470deec059720b9e3a70ff4e76c81b42fc8b8cfcf09ea4d92d6b2f554d961219",
       "id": "xo-fuse",
       "policy": "83647db49470e63e37d17c7f2215a3aba30ff488c58e0f459982f1bb62b95449",
       "pr": null,
@@ -1243,10 +1243,10 @@
         {
           "ref": "head:vatesfr/xen-orchestra",
           "status": "HEAD",
-          "value": "ea3d19a93bb5ea49752fd2e4b20f447e589c67aa"
+          "value": "5b56160ef2006be73e6395f6c6b1e1a4fdacf0e2"
         }
       ],
-      "fingerprint": "7729c27df476ec6427ee54d00ae76616b3ef2eaa58aef9e1f1f2efad28fa3382",
+      "fingerprint": "e5391d37cf01409ef7ff1d4ca1614d6ea21221e198b116aae6a13433bea7f1c8",
       "id": "xo-isolation",
       "policy": "686758d1eab808c0a43eee7506e9df1c7e1df3746097613ca0f7acf2760dafe8",
       "pr": null,
@@ -1312,10 +1312,10 @@
         {
           "ref": "head:vatesfr/xen-orchestra",
           "status": "HEAD",
-          "value": "ea3d19a93bb5ea49752fd2e4b20f447e589c67aa"
+          "value": "5b56160ef2006be73e6395f6c6b1e1a4fdacf0e2"
         }
       ],
-      "fingerprint": "de6f02fe99d00a58db30bb1f5224c4c6ca2e270d8924c235be9cdd5752a95632",
+      "fingerprint": "87319e025db874f083bac8676da5a586ae9e6fca8f25ece183bec07337b5599b",
       "id": "xo-packaging",
       "policy": "147267c7ce4e03f8ecd9280bf3fa834a0efc5f56258ff4f8dfeb065b0b60ae6d",
       "pr": null,
@@ -1330,10 +1330,10 @@
         {
           "ref": "head:vatesfr/xen-orchestra",
           "status": "HEAD",
-          "value": "ea3d19a93bb5ea49752fd2e4b20f447e589c67aa"
+          "value": "5b56160ef2006be73e6395f6c6b1e1a4fdacf0e2"
         }
       ],
-      "fingerprint": "6d781c3b41d2de797f18f97a5ddce0b62aadb969562881b4ba8f4db30ee7fc6e",
+      "fingerprint": "da4fdfaf5ff954a835a4a99d0291eed4875c206c181c2e933a2f9bbdab067e4d",
       "id": "xo-permissions",
       "policy": "0e6fbd63cb435f6052b0a2abfbabcc1e6b04d8636a859a7bb87c61fbe59769f3",
       "pr": null,
@@ -1342,7 +1342,7 @@
     },
     "xo-restore": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1360,7 +1360,7 @@
     },
     "xo-retention": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1389,10 +1389,10 @@
         {
           "ref": "head:xapi-project/xen-api",
           "status": "HEAD",
-          "value": "f9a63c843df1ff1e154397d9876760f588dd5138"
+          "value": "c36fb2c8364d792c36f6688638c2c482d1c1f99f"
         }
       ],
-      "fingerprint": "363146c3a9f1de3deb5422a073ade38ec53d9d7065c24f6778a94417b6715d51",
+      "fingerprint": "3a9f77e64da5497b43d5d57023cb387d1126f6249ad30da17c6a4a4abef0b690",
       "id": "xva-ahci",
       "policy": "ba9d44a561a1a37b4da7f45444708860cf63814b5f48496a93c1d84353344339",
       "pr": null,
@@ -1416,5 +1416,5 @@
   ],
   "schema": 1,
   "source": "25f4b5ee14cda0bf60eff08f7a1186079c29bd5d",
-  "time": "2026-12-29T13:02:21+00:00"
+  "time": "2026-12-30T12:15:49+00:00"
 }
