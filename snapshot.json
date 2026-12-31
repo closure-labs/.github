@@ -75,11 +75,11 @@
       },
       "pins": {
         "determinate": "c767ae7a4446ed6ab469bd44b3850ea11bb91bb2",
-        "nixpkgs": "1fbe61b5b2777efca71359c92e61e1a638760997",
+        "nixpkgs": "c0e0185d28c3e3e945c9a937dc59cc1f7ea5c684",
         "xo": "b7e3ed25496035880b82e0c4acd3685d37c5de63"
       },
       "prs": {},
-      "sha": "65a6027d921a73f1d1d5218b2ca4234b508f2c01"
+      "sha": "ad602b7d0916ab91fbf2aea3905ef9ecc0168575"
     },
     "mish@main": {
       "files": {
@@ -1020,7 +1020,7 @@
     },
     "maestro-boost": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": false,
       "evidence": [
         {
@@ -1039,12 +1039,12 @@
           "value": "merged"
         }
       ],
-      "fingerprint": "a80974f5b6e77b023fc193092dae4bc272f344882f2f1859450242059dbb1020",
+      "fingerprint": "e863e185f144624eeb8a7c98fe7fcf82e0c1ab92820ea9c5020ea8275e7082ad",
       "id": "maestro-boost",
       "lock": {
         "contains": false,
         "name": "nixpkgs",
-        "revision": "1fbe61b5b2777efca71359c92e61e1a638760997"
+        "revision": "c0e0185d28c3e3e945c9a937dc59cc1f7ea5c684"
       },
       "policy": "5c60050c8d9abfb834caf88f3dcaded0549f9601afdc374a1bfa86411e90cbdf",
       "pr": null,
@@ -1053,7 +1053,7 @@
     },
     "maestro-build": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": true,
       "evidence": [
         {
@@ -1062,16 +1062,16 @@
           "value": "v3.26.0"
         }
       ],
-      "fingerprint": "86b34d0b98e52880d3bcbf5858a7bbad56e19c4973c6c72d16048bcd369771b9",
+      "fingerprint": "f4029b7187a9fbb12ae27c18efad85edd4ceb402b1c95f71338084ef0a2376d0",
       "id": "maestro-build",
       "policy": "8ae613c9331787e25d80537a319a7d9186f9687b80516c1d770295dcfb6f517f",
       "pr": null,
       "repo": "maestro",
-      "status": "OPEN"
+      "status": "UPDATE_AVAILABLE"
     },
     "maestro-cxa": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": true,
       "evidence": [
         {
@@ -1080,16 +1080,16 @@
           "value": "v3.26.0"
         }
       ],
-      "fingerprint": "85d446402bd43d0fe7b9a902fb4e8b9408fcab70a8a301f39ced7c5a66458cad",
+      "fingerprint": "1c955e84b7c4ff09ae2e20b1eb32210e472aac9181bd6aef9d926bd1eeb744a6",
       "id": "maestro-cxa",
       "policy": "bbd3620a873118a79d979fcba6bd2e9451ea15c5279d82be8b6486d77543462b",
       "pr": null,
       "repo": "maestro",
-      "status": "OPEN"
+      "status": "UPDATE_AVAILABLE"
     },
     "maestro-inventory": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": false,
       "evidence": [
         {
@@ -1103,7 +1103,7 @@
           "value": "v1.10.0"
         }
       ],
-      "fingerprint": "cd9bc5a982a9b0e1f4451eea335d61ef4f53b44de5b6d07b845832ed17432a8f",
+      "fingerprint": "d3357d2719e80e077e3ba60dd1272358005d8a1f83b9c45bfe943ebf1a8b2935",
       "id": "maestro-inventory",
       "policy": "559213dd1203b269733b16595dfcb7c4c3dfeb8a4522b4b4fb7d71a19ec36d29",
       "pr": null,
@@ -1112,7 +1112,7 @@
     },
     "maestro-runtime": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": false,
       "evidence": [
         {
@@ -1121,16 +1121,16 @@
           "value": "v3.26.0"
         }
       ],
-      "fingerprint": "436e879b5b4fa5d383e183d22ef88b482297ead8fec76ce43ea85c62fda2fbfb",
+      "fingerprint": "e7a82deabf32c96935eb67f81d893990d9755a653791f60c343a7e2c901b3f52",
       "id": "maestro-runtime",
       "policy": "f1890440fdcfd292ebc457a6311e3de6b76e6281352f1c58d71fc4c62215b105",
       "pr": null,
       "repo": "maestro",
-      "status": "OPEN"
+      "status": "UPDATE_AVAILABLE"
     },
     "maestro-xo": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": false,
       "evidence": [
         {
@@ -1144,12 +1144,12 @@
           "value": "v6.11.0"
         }
       ],
-      "fingerprint": "e10a12b368824c83eda3d19b466254df27486c8933dc3228a1d8ad1f0393f400",
+      "fingerprint": "1213e76bf16118cedca1b52c892bb177a5ce6f81ffb995472b601138de7ff25b",
       "id": "maestro-xo",
       "policy": "03100b642f29b52d540a049e93aac4bae075c055bb2a11b6e158cd37895863d9",
       "pr": null,
       "repo": "maestro",
-      "status": "OPEN"
+      "status": "UPDATE_AVAILABLE"
     },
     "mish-clients": {
       "branch": "main",
@@ -1164,12 +1164,12 @@
         {
           "ref": "head:permissionlesstech/bitchat",
           "status": "HEAD",
-          "value": "3b6fdb558eb5c0c4128238c1742b44a72647c637"
+          "value": "0de3a3616d5d9623ebeb146b30144dc6b58c3bbe"
         },
         {
           "ref": "head:permissionlesstech/bitchat-android",
           "status": "HEAD",
-          "value": "7ca7f9ad587cd7f6a52cae993192167a0c050be8"
+          "value": "2d29e45a52f89419d573137e6ccc9e95f39f553a"
         },
         {
           "ref": "head:stevemoraco/bitchat-in-browser",
@@ -1177,7 +1177,7 @@
           "value": "b612d4a513ab9a585aa51a39a01076b06d2338c1"
         }
       ],
-      "fingerprint": "429f3f91878d9de75d860b9404e42b534c8b2dbcf050aba446074ef1e853b929",
+      "fingerprint": "2659dfc0eb0f938f4bc7879c791b938e51bd8a77e69af89273d33901ab0e16ed",
       "id": "mish-clients",
       "policy": "261fd22da39bbdf6689b5bd49f41c67ab6f1da2f7962b399f1b7c8a2a564600c",
       "pr": null,
@@ -1220,7 +1220,7 @@
         {
           "ref": "head:vatesfr/xen-orchestra",
           "status": "HEAD",
-          "value": "5b56160ef2006be73e6395f6c6b1e1a4fdacf0e2"
+          "value": "8f89fc64457f19c04408ff20f662de62f7066b1d"
         },
         {
           "ref": "pr:vatesfr/xen-orchestra#10609",
@@ -1228,7 +1228,7 @@
           "value": "open"
         }
       ],
-      "fingerprint": "470deec059720b9e3a70ff4e76c81b42fc8b8cfcf09ea4d92d6b2f554d961219",
+      "fingerprint": "e79b2bcafa39f4cba8fa9acdb40ce4e07431dcf9432f5142a812ab68abb8f3bd",
       "id": "xo-fuse",
       "policy": "83647db49470e63e37d17c7f2215a3aba30ff488c58e0f459982f1bb62b95449",
       "pr": null,
@@ -1243,10 +1243,10 @@
         {
           "ref": "head:vatesfr/xen-orchestra",
           "status": "HEAD",
-          "value": "5b56160ef2006be73e6395f6c6b1e1a4fdacf0e2"
+          "value": "8f89fc64457f19c04408ff20f662de62f7066b1d"
         }
       ],
-      "fingerprint": "e5391d37cf01409ef7ff1d4ca1614d6ea21221e198b116aae6a13433bea7f1c8",
+      "fingerprint": "5af5faebd4cdab0b38c47a1ad05bdcb402fa591da856d76f32e94d8dbbfaee44",
       "id": "xo-isolation",
       "policy": "686758d1eab808c0a43eee7506e9df1c7e1df3746097613ca0f7acf2760dafe8",
       "pr": null,
@@ -1312,10 +1312,10 @@
         {
           "ref": "head:vatesfr/xen-orchestra",
           "status": "HEAD",
-          "value": "5b56160ef2006be73e6395f6c6b1e1a4fdacf0e2"
+          "value": "8f89fc64457f19c04408ff20f662de62f7066b1d"
         }
       ],
-      "fingerprint": "87319e025db874f083bac8676da5a586ae9e6fca8f25ece183bec07337b5599b",
+      "fingerprint": "9c3d4696aba9a3a24a0e7fd74b53d9ee682a2f62bd1a96141795828560add464",
       "id": "xo-packaging",
       "policy": "147267c7ce4e03f8ecd9280bf3fa834a0efc5f56258ff4f8dfeb065b0b60ae6d",
       "pr": null,
@@ -1330,10 +1330,10 @@
         {
           "ref": "head:vatesfr/xen-orchestra",
           "status": "HEAD",
-          "value": "5b56160ef2006be73e6395f6c6b1e1a4fdacf0e2"
+          "value": "8f89fc64457f19c04408ff20f662de62f7066b1d"
         }
       ],
-      "fingerprint": "da4fdfaf5ff954a835a4a99d0291eed4875c206c181c2e933a2f9bbdab067e4d",
+      "fingerprint": "9e53b7ca0089905cfdbacbee93abc264bcad351fc30244d72bff85f389bf5336",
       "id": "xo-permissions",
       "policy": "0e6fbd63cb435f6052b0a2abfbabcc1e6b04d8636a859a7bb87c61fbe59769f3",
       "pr": null,
@@ -1389,10 +1389,10 @@
         {
           "ref": "head:xapi-project/xen-api",
           "status": "HEAD",
-          "value": "c36fb2c8364d792c36f6688638c2c482d1c1f99f"
+          "value": "69276b2ae90badae7ddcfc86a8738563dd73b117"
         }
       ],
-      "fingerprint": "3a9f77e64da5497b43d5d57023cb387d1126f6249ad30da17c6a4a4abef0b690",
+      "fingerprint": "fcd952fded4a719b75e6a577f24edc08fc2f2a25c0315c069d9bd5aa22ee9d75",
       "id": "xva-ahci",
       "policy": "ba9d44a561a1a37b4da7f45444708860cf63814b5f48496a93c1d84353344339",
       "pr": null,
@@ -1416,5 +1416,5 @@
   ],
   "schema": 1,
   "source": "25f4b5ee14cda0bf60eff08f7a1186079c29bd5d",
-  "time": "2026-12-30T12:15:49+00:00"
+  "time": "2026-12-31T12:44:15+00:00"
 }
