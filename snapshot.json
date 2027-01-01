@@ -1020,7 +1020,7 @@
     },
     "maestro-boost": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1053,7 +1053,7 @@
     },
     "maestro-build": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": true,
       "evidence": [
         {
@@ -1067,11 +1067,11 @@
       "policy": "8ae613c9331787e25d80537a319a7d9186f9687b80516c1d770295dcfb6f517f",
       "pr": null,
       "repo": "maestro",
-      "status": "UPDATE_AVAILABLE"
+      "status": "OPEN"
     },
     "maestro-cxa": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": true,
       "evidence": [
         {
@@ -1085,11 +1085,11 @@
       "policy": "bbd3620a873118a79d979fcba6bd2e9451ea15c5279d82be8b6486d77543462b",
       "pr": null,
       "repo": "maestro",
-      "status": "UPDATE_AVAILABLE"
+      "status": "OPEN"
     },
     "maestro-inventory": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1112,7 +1112,7 @@
     },
     "maestro-runtime": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1126,11 +1126,11 @@
       "policy": "f1890440fdcfd292ebc457a6311e3de6b76e6281352f1c58d71fc4c62215b105",
       "pr": null,
       "repo": "maestro",
-      "status": "UPDATE_AVAILABLE"
+      "status": "OPEN"
     },
     "maestro-xo": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1149,11 +1149,11 @@
       "policy": "03100b642f29b52d540a049e93aac4bae075c055bb2a11b6e158cd37895863d9",
       "pr": null,
       "repo": "maestro",
-      "status": "UPDATE_AVAILABLE"
+      "status": "OPEN"
     },
     "mish-clients": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1182,7 +1182,7 @@
       "policy": "261fd22da39bbdf6689b5bd49f41c67ab6f1da2f7962b399f1b7c8a2a564600c",
       "pr": null,
       "repo": "mish",
-      "status": "UPDATE_AVAILABLE"
+      "status": "OPEN"
     },
     "once-nix": {
       "branch": "main",
@@ -1220,7 +1220,7 @@
         {
           "ref": "head:vatesfr/xen-orchestra",
           "status": "HEAD",
-          "value": "8f89fc64457f19c04408ff20f662de62f7066b1d"
+          "value": "dd1260bdff1bdfebe486863006b82f68ff4b60ff"
         },
         {
           "ref": "pr:vatesfr/xen-orchestra#10609",
@@ -1228,7 +1228,7 @@
           "value": "open"
         }
       ],
-      "fingerprint": "e79b2bcafa39f4cba8fa9acdb40ce4e07431dcf9432f5142a812ab68abb8f3bd",
+      "fingerprint": "aa61254b69e31a9c849057f290dd8c7aae7af68e0cb7354b2d942cd4ba087fb1",
       "id": "xo-fuse",
       "policy": "83647db49470e63e37d17c7f2215a3aba30ff488c58e0f459982f1bb62b95449",
       "pr": null,
@@ -1243,10 +1243,10 @@
         {
           "ref": "head:vatesfr/xen-orchestra",
           "status": "HEAD",
-          "value": "8f89fc64457f19c04408ff20f662de62f7066b1d"
+          "value": "dd1260bdff1bdfebe486863006b82f68ff4b60ff"
         }
       ],
-      "fingerprint": "5af5faebd4cdab0b38c47a1ad05bdcb402fa591da856d76f32e94d8dbbfaee44",
+      "fingerprint": "2ff36f3a05c1123f4c998d4ad0e1f74a5b773f9809b4f19452c1c09ec80c031d",
       "id": "xo-isolation",
       "policy": "686758d1eab808c0a43eee7506e9df1c7e1df3746097613ca0f7acf2760dafe8",
       "pr": null,
@@ -1312,10 +1312,10 @@
         {
           "ref": "head:vatesfr/xen-orchestra",
           "status": "HEAD",
-          "value": "8f89fc64457f19c04408ff20f662de62f7066b1d"
+          "value": "dd1260bdff1bdfebe486863006b82f68ff4b60ff"
         }
       ],
-      "fingerprint": "9c3d4696aba9a3a24a0e7fd74b53d9ee682a2f62bd1a96141795828560add464",
+      "fingerprint": "b38a4e41414e04ef83e5bb0de4f43767302deec7f62a494a45183f3c11c93101",
       "id": "xo-packaging",
       "policy": "147267c7ce4e03f8ecd9280bf3fa834a0efc5f56258ff4f8dfeb065b0b60ae6d",
       "pr": null,
@@ -1330,10 +1330,10 @@
         {
           "ref": "head:vatesfr/xen-orchestra",
           "status": "HEAD",
-          "value": "8f89fc64457f19c04408ff20f662de62f7066b1d"
+          "value": "dd1260bdff1bdfebe486863006b82f68ff4b60ff"
         }
       ],
-      "fingerprint": "9e53b7ca0089905cfdbacbee93abc264bcad351fc30244d72bff85f389bf5336",
+      "fingerprint": "872ddeb5ca4c48b2fcb84bb45cd9cebb702c1c5b19d1238fde1796aa7d9afb1c",
       "id": "xo-permissions",
       "policy": "0e6fbd63cb435f6052b0a2abfbabcc1e6b04d8636a859a7bb87c61fbe59769f3",
       "pr": null,
@@ -1378,7 +1378,7 @@
     },
     "xva-ahci": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1397,7 +1397,7 @@
       "policy": "ba9d44a561a1a37b4da7f45444708860cf63814b5f48496a93c1d84353344339",
       "pr": null,
       "repo": "xva-ngelical",
-      "status": "UPDATE_AVAILABLE"
+      "status": "OPEN"
     }
   },
   "repositories": [
@@ -1416,5 +1416,5 @@
   ],
   "schema": 1,
   "source": "25f4b5ee14cda0bf60eff08f7a1186079c29bd5d",
-  "time": "2026-12-31T12:44:15+00:00"
+  "time": "2027-01-01T13:11:28+00:00"
 }
