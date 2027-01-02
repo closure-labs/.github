@@ -665,39 +665,39 @@
     },
     "foundation-chatgpt": {
       "branch": "main",
-      "changed": false,
+      "changed": true,
       "eligible": false,
       "evidence": [
         {
           "ref": "head:csoftware-arigpt/nixos-chatgpt",
           "status": "HEAD",
-          "value": "fdd70e13a533c922b2d229721576ef76d14eb300"
+          "value": "b328a4d3cbe0d39511d8c41245192d76ea2a8616"
         }
       ],
-      "fingerprint": "d067b095fc43e61706b0579713fde88c3b11885dc1a84dec1d8e76206932fa59",
+      "fingerprint": "efa9cc87f55aa982ab44989ba164ce4358e109d3e4798df50b9d25ed6ff2d58d",
       "id": "foundation-chatgpt",
       "policy": "c3de7d66e5e3be4c68aacc5c3d646340d2cfec17254a831291f62d49a6fd7e14",
       "pr": null,
       "repo": "foundation",
-      "status": "OPEN"
+      "status": "UPDATE_AVAILABLE"
     },
     "foundation-chatgpt@release-0.6": {
       "branch": "release-0.6",
-      "changed": false,
+      "changed": true,
       "eligible": false,
       "evidence": [
         {
           "ref": "head:csoftware-arigpt/nixos-chatgpt",
           "status": "HEAD",
-          "value": "fdd70e13a533c922b2d229721576ef76d14eb300"
+          "value": "b328a4d3cbe0d39511d8c41245192d76ea2a8616"
         }
       ],
-      "fingerprint": "12c1cfad9c9f29fd9ff6c37a7a3ace8a89b0121c8d8349ba853b835c9a35abb3",
+      "fingerprint": "3ffcb6bd66a4ac2e6e2e0580a09ec1cb78e891cc545e7891ead2b022de7d0d7d",
       "id": "foundation-chatgpt",
       "policy": "c3de7d66e5e3be4c68aacc5c3d646340d2cfec17254a831291f62d49a6fd7e14",
       "pr": null,
       "repo": "foundation",
-      "status": "OPEN"
+      "status": "UPDATE_AVAILABLE"
     },
     "foundation-chromium": {
       "branch": "main",
@@ -1209,7 +1209,7 @@
     },
     "xo-fuse": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": true,
       "evidence": [
         {
@@ -1233,11 +1233,11 @@
       "policy": "83647db49470e63e37d17c7f2215a3aba30ff488c58e0f459982f1bb62b95449",
       "pr": null,
       "repo": "xo-nixpkg",
-      "status": "UPDATE_AVAILABLE"
+      "status": "OPEN"
     },
     "xo-isolation": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1251,7 +1251,7 @@
       "policy": "686758d1eab808c0a43eee7506e9df1c7e1df3746097613ca0f7acf2760dafe8",
       "pr": null,
       "repo": "xo-nixpkg",
-      "status": "UPDATE_AVAILABLE"
+      "status": "OPEN"
     },
     "xo-libvhdi": {
       "branch": "main",
@@ -1306,7 +1306,7 @@
     },
     "xo-packaging": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": false,
       "evidence": [
         {
@@ -1320,11 +1320,11 @@
       "policy": "147267c7ce4e03f8ecd9280bf3fa834a0efc5f56258ff4f8dfeb065b0b60ae6d",
       "pr": null,
       "repo": "xo-nixpkg",
-      "status": "UPDATE_AVAILABLE"
+      "status": "OPEN"
     },
     "xo-permissions": {
       "branch": "main",
-      "changed": true,
+      "changed": false,
       "eligible": true,
       "evidence": [
         {
@@ -1338,7 +1338,7 @@
       "policy": "0e6fbd63cb435f6052b0a2abfbabcc1e6b04d8636a859a7bb87c61fbe59769f3",
       "pr": null,
       "repo": "xo-nixpkg",
-      "status": "UPDATE_AVAILABLE"
+      "status": "OPEN"
     },
     "xo-restore": {
       "branch": "main",
@@ -1416,5 +1416,5 @@
   ],
   "schema": 1,
   "source": "25f4b5ee14cda0bf60eff08f7a1186079c29bd5d",
-  "time": "2027-01-01T13:11:28+00:00"
+  "time": "2027-01-02T11:46:27+00:00"
 }
